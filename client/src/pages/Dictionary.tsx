@@ -68,11 +68,13 @@ export default function Dictionary() {
   };
 
   return (
-    <div className="min-h-screen bg-background py-12 px-4">
+    <div className="min-h-screen py-8 sm:py-12 px-4">
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold mb-2">Dictionnaire Franco-Russe</h1>
-          <p className="text-muted-foreground">Recherchez des mots et découvrez leurs traductions</p>
+        <div className="text-center mb-8 sm:mb-12">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-2 sm:mb-3 bg-gradient-to-r from-primary via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+            Dictionnaire Franco-Russe
+          </h1>
+          <p className="text-sm sm:text-base text-muted-foreground">Recherchez des mots et découvrez leurs traductions</p>
         </div>
 
         <SearchBar

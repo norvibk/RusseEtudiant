@@ -14,7 +14,7 @@ export default function SearchHistory({ items, onItemClick, onClear }: SearchHis
   return (
     <div className="w-full max-w-3xl mx-auto mt-6">
       <div className="flex items-center justify-between mb-3">
-        <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
+        <div className="flex items-center gap-2 text-xs sm:text-sm font-medium text-muted-foreground">
           <Clock className="h-4 w-4" />
           <span>Recherches récentes</span>
         </div>
@@ -23,6 +23,7 @@ export default function SearchHistory({ items, onItemClick, onClear }: SearchHis
           onClick={onClear}
           variant="ghost"
           size="sm"
+          className="text-xs sm:text-sm"
         >
           Effacer
         </Button>
@@ -33,10 +34,10 @@ export default function SearchHistory({ items, onItemClick, onClear }: SearchHis
             key={index}
             data-testid={`button-history-${index}`}
             onClick={() => onItemClick(item)}
-            className="w-full text-left px-4 py-2 rounded-md hover-elevate active-elevate-2 bg-card border border-card-border flex items-center justify-between"
+            className="w-full text-left px-3 sm:px-4 py-2 rounded-md hover-elevate active-elevate-2 backdrop-blur-sm bg-card/80 border border-card-border flex items-center justify-between transition-all"
           >
-            <span className="text-sm">{item.word}</span>
-            <span className="text-xs text-muted-foreground">
+            <span className="text-sm truncate flex-1">{item.word}</span>
+            <span className="text-xs text-muted-foreground ml-2 flex-shrink-0">
               {item.direction === 'FR_RU' ? '🇫🇷 → 🇷🇺' : '🇷🇺 → 🇫🇷'}
             </span>
           </button>

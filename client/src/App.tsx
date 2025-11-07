@@ -1,14 +1,15 @@
-import { Switch, Route, Link, useLocation } from "wouter";
+import { Switch, Route, useLocation } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Dictionary from "@/pages/Dictionary";
 import Flashcards from "@/pages/Flashcards";
+import Vocabulary from "@/pages/Vocabulary";
 import AnimatedBackground from "@/components/AnimatedBackground";
 
 function Navigation() {
-  const [location] = useLocation();
+  const [location, setLocation] = useLocation();
 
   return (
     <nav className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60 shadow-sm">
@@ -18,11 +19,11 @@ function Navigation() {
             Dico Russe Étudiant
           </h1>
           
-          <div className="flex gap-1">
-            <Link
-              href="/"
+          <div className="flex gap-1 overflow-x-auto">
+            <button
+              onClick={() => setLocation('/')}
               data-testid="link-dictionary"
-              className={`px-3 sm:px-6 py-2 rounded-md text-sm sm:text-base font-medium transition-all ${
+              className={`px-3 sm:px-6 py-2 rounded-md text-sm sm:text-base font-medium transition-all whitespace-nowrap ${
                 location === '/'
                   ? 'bg-primary text-primary-foreground shadow-md'
                   : 'text-muted-foreground hover-elevate active-elevate-2'
@@ -30,11 +31,11 @@ function Navigation() {
             >
               <span className="hidden sm:inline">Dictionnaire</span>
               <span className="sm:hidden">Dico</span>
-            </Link>
-            <Link
-              href="/flashcards"
+            </button>
+            <button
+              onClick={() => setLocation('/flashcards')}
               data-testid="link-flashcards"
-              className={`px-3 sm:px-6 py-2 rounded-md text-sm sm:text-base font-medium transition-all ${
+              className={`px-3 sm:px-6 py-2 rounded-md text-sm sm:text-base font-medium transition-all whitespace-nowrap ${
                 location === '/flashcards'
                   ? 'bg-primary text-primary-foreground shadow-md'
                   : 'text-muted-foreground hover-elevate active-elevate-2'
@@ -42,7 +43,19 @@ function Navigation() {
             >
               <span className="hidden sm:inline">Apprentissage</span>
               <span className="sm:hidden">Apprendre</span>
-            </Link>
+            </button>
+            <button
+              onClick={() => setLocation('/vocabulary')}
+              data-testid="link-vocabulary"
+              className={`px-3 sm:px-6 py-2 rounded-md text-sm sm:text-base font-medium transition-all whitespace-nowrap ${
+                location === '/vocabulary'
+                  ? 'bg-primary text-primary-foreground shadow-md'
+                  : 'text-muted-foreground hover-elevate active-elevate-2'
+              }`}
+            >
+              <span className="hidden sm:inline">Vocabulaire</span>
+              <span className="sm:hidden">Vocab</span>
+            </button>
           </div>
         </div>
       </div>
@@ -55,6 +68,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Dictionary} />
       <Route path="/flashcards" component={Flashcards} />
+      <Route path="/vocabulary" component={Vocabulary} />
     </Switch>
   );
 }

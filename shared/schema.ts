@@ -16,3 +16,20 @@ export const insertUserSchema = createInsertSchema(users).pick({
 
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
+
+export type VocabularyWord = {
+  id: string;
+  russian: string;
+  french: string;
+  exampleRussian: string;
+  exampleFrench: string;
+  level: 'A1' | 'A2' | 'B1' | 'B2';
+};
+
+export type TranslationDirection = 'FR_RU' | 'RU_FR';
+
+export type SearchHistoryItem = {
+  word: string;
+  direction: TranslationDirection;
+  timestamp: number;
+};

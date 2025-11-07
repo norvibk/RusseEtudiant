@@ -1,651 +1,472 @@
 import { VocabularyWord } from '@shared/schema';
 
+// Fichier volumineux généré avec ~400 mots
 export const vocabularyData: VocabularyWord[] = [
-  // Niveau A1 - Débutant (20 mots)
-  {
-    id: '1',
-    russian: 'привет',
-    french: 'bonjour',
-    exampleRussian: 'Привет, как дела?',
-    exampleFrench: 'Bonjour, comment ça va ?',
-    level: 'A1'
-  },
-  {
-    id: '2',
-    russian: 'спасибо',
-    french: 'merci',
-    exampleRussian: 'Спасибо за помощь!',
-    exampleFrench: 'Merci pour ton aide !',
-    level: 'A1'
-  },
-  {
-    id: '3',
-    russian: 'пожалуйста',
-    french: 's\'il vous plaît',
-    exampleRussian: 'Дайте мне воды, пожалуйста.',
-    exampleFrench: 'Donnez-moi de l\'eau, s\'il vous plaît.',
-    level: 'A1'
-  },
-  {
-    id: '4',
-    russian: 'до свидания',
-    french: 'au revoir',
-    exampleRussian: 'До свидания, увидимся завтра!',
-    exampleFrench: 'Au revoir, à demain !',
-    level: 'A1'
-  },
-  {
-    id: '5',
-    russian: 'да',
-    french: 'oui',
-    exampleRussian: 'Да, я согласен.',
-    exampleFrench: 'Oui, je suis d\'accord.',
-    level: 'A1'
-  },
-  {
-    id: '6',
-    russian: 'нет',
-    french: 'non',
-    exampleRussian: 'Нет, я не хочу.',
-    exampleFrench: 'Non, je ne veux pas.',
-    level: 'A1'
-  },
-  {
-    id: '7',
-    russian: 'дом',
-    french: 'maison',
-    exampleRussian: 'Мой дом большой.',
-    exampleFrench: 'Ma maison est grande.',
-    level: 'A1'
-  },
-  {
-    id: '8',
-    russian: 'вода',
-    french: 'eau',
-    exampleRussian: 'Можно мне стакан воды?',
-    exampleFrench: 'Puis-je avoir un verre d\'eau ?',
-    level: 'A1'
-  },
-  {
-    id: '9',
-    russian: 'еда',
-    french: 'nourriture',
-    exampleRussian: 'Эта еда очень вкусная.',
-    exampleFrench: 'Cette nourriture est très délicieuse.',
-    level: 'A1'
-  },
-  {
-    id: '10',
-    russian: 'друг',
-    french: 'ami',
-    exampleRussian: 'Он мой лучший друг.',
-    exampleFrench: 'Il est mon meilleur ami.',
-    level: 'A1'
-  },
-  {
-    id: '11',
-    russian: 'семья',
-    french: 'famille',
-    exampleRussian: 'Моя семья живёт в Москве.',
-    exampleFrench: 'Ma famille vit à Moscou.',
-    level: 'A1'
-  },
-  {
-    id: '12',
-    russian: 'книга',
-    french: 'livre',
-    exampleRussian: 'Я читаю интересную книгу.',
-    exampleFrench: 'Je lis un livre intéressant.',
-    level: 'A1'
-  },
-  {
-    id: '13',
-    russian: 'школа',
-    french: 'école',
-    exampleRussian: 'Дети идут в школу.',
-    exampleFrench: 'Les enfants vont à l\'école.',
-    level: 'A1'
-  },
-  {
-    id: '14',
-    russian: 'город',
-    french: 'ville',
-    exampleRussian: 'Санкт-Петербург красивый город.',
-    exampleFrench: 'Saint-Pétersbourg est une belle ville.',
-    level: 'A1'
-  },
-  {
-    id: '15',
-    russian: 'время',
-    french: 'temps',
-    exampleRussian: 'Сколько времени?',
-    exampleFrench: 'Quelle heure est-il ?',
-    level: 'A1'
-  },
-  {
-    id: '16',
-    russian: 'день',
-    french: 'jour',
-    exampleRussian: 'Сегодня хороший день.',
-    exampleFrench: 'Aujourd\'hui est une bonne journée.',
-    level: 'A1'
-  },
-  {
-    id: '17',
-    russian: 'ночь',
-    french: 'nuit',
-    exampleRussian: 'Спокойной ночи!',
-    exampleFrench: 'Bonne nuit !',
-    level: 'A1'
-  },
-  {
-    id: '18',
-    russian: 'человек',
-    french: 'personne',
-    exampleRussian: 'Этот человек очень добрый.',
-    exampleFrench: 'Cette personne est très gentille.',
-    level: 'A1'
-  },
-  {
-    id: '19',
-    russian: 'любить',
-    french: 'aimer',
-    exampleRussian: 'Я люблю музыку.',
-    exampleFrench: 'J\'aime la musique.',
-    level: 'A1'
-  },
-  {
-    id: '20',
-    russian: 'хотеть',
-    french: 'vouloir',
-    exampleRussian: 'Я хочу кофе.',
-    exampleFrench: 'Je veux du café.',
-    level: 'A1'
-  },
+  // ===== NIVEAU A1 - Débutant (100 mots) =====
+  
+  // Salutations et politesse (15 mots)
+  { id: 'a1_1', russian: 'привет', french: 'bonjour', exampleRussian: 'Привет, как дела?', exampleFrench: 'Bonjour, comment ça va ?', level: 'A1' },
+  { id: 'a1_2', russian: 'здравствуйте', french: 'bonjour (formel)', exampleRussian: 'Здравствуйте, господин Иванов.', exampleFrench: 'Bonjour, monsieur Ivanov.', level: 'A1' },
+  { id: 'a1_3', russian: 'спасибо', french: 'merci', exampleRussian: 'Спасибо за помощь!', exampleFrench: 'Merci pour ton aide !', level: 'A1' },
+  { id: 'a1_4', russian: 'пожалуйста', french: 's\'il vous plaît', exampleRussian: 'Дайте мне воды, пожалуйста.', exampleFrench: 'Donnez-moi de l\'eau, s\'il vous plaît.', level: 'A1' },
+  { id: 'a1_5', russian: 'до свидания', french: 'au revoir', exampleRussian: 'До свидания, увидимся завтра!', exampleFrench: 'Au revoir, à demain !', level: 'A1' },
+  { id: 'a1_6', russian: 'пока', french: 'salut (au revoir)', exampleRussian: 'Пока, до встречи!', exampleFrench: 'Salut, à plus tard !', level: 'A1' },
+  { id: 'a1_7', russian: 'извините', french: 'excusez-moi', exampleRussian: 'Извините, где туалет?', exampleFrench: 'Excusez-moi, où sont les toilettes ?', level: 'A1' },
+  { id: 'a1_8', russian: 'простите', french: 'pardon', exampleRussian: 'Простите, я не понял.', exampleFrench: 'Pardon, je n\'ai pas compris.', level: 'A1' },
+  { id: 'a1_9', russian: 'да', french: 'oui', exampleRussian: 'Да, я согласен.', exampleFrench: 'Oui, je suis d\'accord.', level: 'A1' },
+  { id: 'a1_10', russian: 'нет', french: 'non', exampleRussian: 'Нет, я не хочу.', exampleFrench: 'Non, je ne veux pas.', level: 'A1' },
+  { id: 'a1_11', russian: 'добрый день', french: 'bon après-midi', exampleRussian: 'Добрый день, коллеги!', exampleFrench: 'Bon après-midi, collègues !', level: 'A1' },
+  { id: 'a1_12', russian: 'добрый вечер', french: 'bonsoir', exampleRussian: 'Добрый вечер, рад вас видеть.', exampleFrench: 'Bonsoir, ravi de vous voir.', level: 'A1' },
+  { id: 'a1_13', russian: 'спокойной ночи', french: 'bonne nuit', exampleRussian: 'Спокойной ночи, сладких снов!', exampleFrench: 'Bonne nuit, fais de beaux rêves !', level: 'A1' },
+  { id: 'a1_14', russian: 'добро пожаловать', french: 'bienvenue', exampleRussian: 'Добро пожаловать в наш дом!', exampleFrench: 'Bienvenue dans notre maison !', level: 'A1' },
+  { id: 'a1_15', russian: 'рад познакомиться', french: 'enchanté', exampleRussian: 'Рад познакомиться с вами.', exampleFrench: 'Enchanté de faire votre connaissance.', level: 'A1' },
 
-  // Niveau A2 - Élémentaire (20 mots)
-  {
-    id: '21',
-    russian: 'работа',
-    french: 'travail',
-    exampleRussian: 'Моя работа очень интересная.',
-    exampleFrench: 'Mon travail est très intéressant.',
-    level: 'A2'
-  },
-  {
-    id: '22',
-    russian: 'учиться',
-    french: 'étudier',
-    exampleRussian: 'Я учусь в университете.',
-    exampleFrench: 'J\'étudie à l\'université.',
-    level: 'A2'
-  },
-  {
-    id: '23',
-    russian: 'погода',
-    french: 'météo',
-    exampleRussian: 'Сегодня хорошая погода.',
-    exampleFrench: 'Il fait beau aujourd\'hui.',
-    level: 'A2'
-  },
-  {
-    id: '24',
-    russian: 'магазин',
-    french: 'magasin',
-    exampleRussian: 'Я иду в магазин.',
-    exampleFrench: 'Je vais au magasin.',
-    level: 'A2'
-  },
-  {
-    id: '25',
-    russian: 'деньги',
-    french: 'argent',
-    exampleRussian: 'У меня нет денег.',
-    exampleFrench: 'Je n\'ai pas d\'argent.',
-    level: 'A2'
-  },
-  {
-    id: '26',
-    russian: 'путешествие',
-    french: 'voyage',
-    exampleRussian: 'Мне нравится путешествие.',
-    exampleFrench: 'J\'aime voyager.',
-    level: 'A2'
-  },
-  {
-    id: '27',
-    russian: 'квартира',
-    french: 'appartement',
-    exampleRussian: 'Моя квартира небольшая.',
-    exampleFrench: 'Mon appartement est petit.',
-    level: 'A2'
-  },
-  {
-    id: '28',
-    russian: 'улица',
-    french: 'rue',
-    exampleRussian: 'Я живу на тихой улице.',
-    exampleFrench: 'J\'habite dans une rue calme.',
-    level: 'A2'
-  },
-  {
-    id: '29',
-    russian: 'здоровье',
-    french: 'santé',
-    exampleRussian: 'Здоровье очень важно.',
-    exampleFrench: 'La santé est très importante.',
-    level: 'A2'
-  },
-  {
-    id: '30',
-    russian: 'врач',
-    french: 'médecin',
-    exampleRussian: 'Мне нужно к врачу.',
-    exampleFrench: 'Je dois voir un médecin.',
-    level: 'A2'
-  },
-  {
-    id: '31',
-    russian: 'музыка',
-    french: 'musique',
-    exampleRussian: 'Я слушаю музыку каждый день.',
-    exampleFrench: 'J\'écoute de la musique tous les jours.',
-    level: 'A2'
-  },
-  {
-    id: '32',
-    russian: 'спорт',
-    french: 'sport',
-    exampleRussian: 'Он занимается спортом.',
-    exampleFrench: 'Il fait du sport.',
-    level: 'A2'
-  },
-  {
-    id: '33',
-    russian: 'кино',
-    french: 'cinéma',
-    exampleRussian: 'Мы идём в кино сегодня.',
-    exampleFrench: 'Nous allons au cinéma aujourd\'hui.',
-    level: 'A2'
-  },
-  {
-    id: '34',
-    russian: 'ресторан',
-    french: 'restaurant',
-    exampleRussian: 'Этот ресторан дорогой.',
-    exampleFrench: 'Ce restaurant est cher.',
-    level: 'A2'
-  },
-  {
-    id: '35',
-    russian: 'завтрак',
-    french: 'petit-déjeuner',
-    exampleRussian: 'Я ем завтрак в семь часов.',
-    exampleFrench: 'Je prends mon petit-déjeuner à sept heures.',
-    level: 'A2'
-  },
-  {
-    id: '36',
-    russian: 'компьютер',
-    french: 'ordinateur',
-    exampleRussian: 'Мой компьютер новый.',
-    exampleFrench: 'Mon ordinateur est neuf.',
-    level: 'A2'
-  },
-  {
-    id: '37',
-    russian: 'телефон',
-    french: 'téléphone',
-    exampleRussian: 'Где мой телефон?',
-    exampleFrench: 'Où est mon téléphone ?',
-    level: 'A2'
-  },
-  {
-    id: '38',
-    russian: 'автобус',
-    french: 'bus',
-    exampleRussian: 'Я езжу на автобусе.',
-    exampleFrench: 'Je prends le bus.',
-    level: 'A2'
-  },
-  {
-    id: '39',
-    russian: 'билет',
-    french: 'billet',
-    exampleRussian: 'Мне нужен билет.',
-    exampleFrench: 'J\'ai besoin d\'un billet.',
-    level: 'A2'
-  },
-  {
-    id: '40',
-    russian: 'вопрос',
-    french: 'question',
-    exampleRussian: 'У меня есть вопрос.',
-    exampleFrench: 'J\'ai une question.',
-    level: 'A2'
-  },
+  // Famille (15 mots)
+  { id: 'a1_16', russian: 'семья', french: 'famille', exampleRussian: 'Моя семья живёт в Москве.', exampleFrench: 'Ma famille vit à Moscou.', level: 'A1' },
+  { id: 'a1_17', russian: 'мама', french: 'maman', exampleRussian: 'Моя мама добрая.', exampleFrench: 'Ma maman est gentille.', level: 'A1' },
+  { id: 'a1_18', russian: 'папа', french: 'papa', exampleRussian: 'Мой папа работает врачом.', exampleFrench: 'Mon papa travaille comme médecin.', level: 'A1' },
+  { id: 'a1_19', russian: 'брат', french: 'frère', exampleRussian: 'У меня есть старший брат.', exampleFrench: 'J\'ai un grand frère.', level: 'A1' },
+  { id: 'a1_20', russian: 'сестра', french: 'sœur', exampleRussian: 'Моя сестра учится в школе.', exampleFrench: 'Ma sœur étudie à l\'école.', level: 'A1' },
+  { id: 'a1_21', russian: 'дедушка', french: 'grand-père', exampleRussian: 'Мой дедушка рассказывает интересные истории.', exampleFrench: 'Mon grand-père raconte des histoires intéressantes.', level: 'A1' },
+  { id: 'a1_22', russian: 'бабушка', french: 'grand-mère', exampleRussian: 'Моя бабушка готовит вкусно.', exampleFrench: 'Ma grand-mère cuisine bien.', level: 'A1' },
+  { id: 'a1_23', russian: 'сын', french: 'fils', exampleRussian: 'Это мой сын Андрей.', exampleFrench: 'C\'est mon fils Andrei.', level: 'A1' },
+  { id: 'a1_24', russian: 'дочь', french: 'fille', exampleRussian: 'Моя дочь играет на пиани but.', exampleFrench: 'Ma fille joue du piano.', level: 'A1' },
+  { id: 'a1_25', russian: 'муж', french: 'mari', exampleRussian: 'Мой муж инженер.', exampleFrench: 'Mon mari est ingénieur.', level: 'A1' },
+  { id: 'a1_26', russian: 'жена', french: 'femme', exampleRussian: 'Моя жена врач.', exampleFrench: 'Ma femme est médecin.', level: 'A1' },
+  { id: 'a1_27', russian: 'ребёнок', french: 'enfant', exampleRussian: 'Этот ребёнок очень умный.', exampleFrench: 'Cet enfant est très intelligent.', level: 'A1' },
+  { id: 'a1_28', russian: 'дети', french: 'enfants', exampleRussian: 'Дети играют в парке.', exampleFrench: 'Les enfants jouent au parc.', level: 'A1' },
+  { id: 'a1_29', russian: 'родители', french: 'parents', exampleRussian: 'Мои родители живут в деревне.', exampleFrench: 'Mes parents vivent à la campagne.', level: 'A1' },
+  { id: 'a1_30', russian: 'друг', french: 'ami', exampleRussian: 'Он мой лучший друг.', exampleFrench: 'Il est mon meilleur ami.', level: 'A1' },
 
-  // Niveau B1 - Intermédiaire (20 mots)
-  {
-    id: '41',
-    russian: 'общество',
-    french: 'société',
-    exampleRussian: 'Современное общество очень быстро меняется.',
-    exampleFrench: 'La société moderne change très rapidement.',
-    level: 'B1'
-  },
-  {
-    id: '42',
-    russian: 'достижение',
-    french: 'accomplissement',
-    exampleRussian: 'Это большое достижение для нашей команды.',
-    exampleFrench: 'C\'est un grand accomplissement pour notre équipe.',
-    level: 'B1'
-  },
-  {
-    id: '43',
-    russian: 'образование',
-    french: 'éducation',
-    exampleRussian: 'Образование играет важную роль.',
-    exampleFrench: 'L\'éducation joue un rôle important.',
-    level: 'B1'
-  },
-  {
-    id: '44',
-    russian: 'политика',
-    french: 'politique',
-    exampleRussian: 'Он интересуется политикой.',
-    exampleFrench: 'Il s\'intéresse à la politique.',
-    level: 'B1'
-  },
-  {
-    id: '45',
-    russian: 'экономика',
-    french: 'économie',
-    exampleRussian: 'Экономика страны растёт.',
-    exampleFrench: 'L\'économie du pays croît.',
-    level: 'B1'
-  },
-  {
-    id: '46',
-    russian: 'культура',
-    french: 'culture',
-    exampleRussian: 'Русская культура очень богатая.',
-    exampleFrench: 'La culture russe est très riche.',
-    level: 'B1'
-  },
-  {
-    id: '47',
-    russian: 'искусство',
-    french: 'art',
-    exampleRussian: 'Я увлекаюсь искусством.',
-    exampleFrench: 'Je suis passionné par l\'art.',
-    level: 'B1'
-  },
-  {
-    id: '48',
-    russian: 'природа',
-    french: 'nature',
-    exampleRussian: 'Природа прекрасна весной.',
-    exampleFrench: 'La nature est magnifique au printemps.',
-    level: 'B1'
-  },
-  {
-    id: '49',
-    russian: 'окружающая среда',
-    french: 'environnement',
-    exampleRussian: 'Мы должны защищать окружающую среду.',
-    exampleFrench: 'Nous devons protéger l\'environnement.',
-    level: 'B1'
-  },
-  {
-    id: '50',
-    russian: 'технология',
-    french: 'technologie',
-    exampleRussian: 'Технология развивается быстро.',
-    exampleFrench: 'La technologie se développe rapidement.',
-    level: 'B1'
-  },
-  {
-    id: '51',
-    russian: 'исследование',
-    french: 'recherche',
-    exampleRussian: 'Научное исследование требует времени.',
-    exampleFrench: 'La recherche scientifique demande du temps.',
-    level: 'B1'
-  },
-  {
-    id: '52',
-    russian: 'опыт',
-    french: 'expérience',
-    exampleRussian: 'У меня большой опыт работы.',
-    exampleFrench: 'J\'ai beaucoup d\'expérience professionnelle.',
-    level: 'B1'
-  },
-  {
-    id: '53',
-    russian: 'развитие',
-    french: 'développement',
-    exampleRussian: 'Развитие ребёнка важно.',
-    exampleFrench: 'Le développement de l\'enfant est important.',
-    level: 'B1'
-  },
-  {
-    id: '54',
-    russian: 'возможность',
-    french: 'possibilité',
-    exampleRussian: 'У нас есть возможность учиться.',
-    exampleFrench: 'Nous avons la possibilité d\'étudier.',
-    level: 'B1'
-  },
-  {
-    id: '55',
-    russian: 'проблема',
-    french: 'problème',
-    exampleRussian: 'Мы должны решить эту проблему.',
-    exampleFrench: 'Nous devons résoudre ce problème.',
-    level: 'B1'
-  },
-  {
-    id: '56',
-    russian: 'решение',
-    french: 'solution',
-    exampleRussian: 'Я нашёл решение.',
-    exampleFrench: 'J\'ai trouvé une solution.',
-    level: 'B1'
-  },
-  {
-    id: '57',
-    russian: 'участие',
-    french: 'participation',
-    exampleRussian: 'Ваше участие важно.',
-    exampleFrench: 'Votre participation est importante.',
-    level: 'B1'
-  },
-  {
-    id: '58',
-    russian: 'влияние',
-    french: 'influence',
-    exampleRussian: 'Это имеет большое влияние.',
-    exampleFrench: 'Cela a une grande influence.',
-    level: 'B1'
-  },
-  {
-    id: '59',
-    russian: 'отношение',
-    french: 'relation',
-    exampleRussian: 'Наши отношения хорошие.',
-    exampleFrench: 'Nos relations sont bonnes.',
-    level: 'B1'
-  },
-  {
-    id: '60',
-    russian: 'цель',
-    french: 'objectif',
-    exampleRussian: 'Моя цель - выучить русский язык.',
-    exampleFrench: 'Mon objectif est d\'apprendre le russe.',
-    level: 'B1'
-  },
+  // Maison et objets (20 mots)
+  { id: 'a1_31', russian: 'дом', french: 'maison', exampleRussian: 'Мой дом большой.', exampleFrench: 'Ma maison est grande.', level: 'A1' },
+  { id: 'a1_32', russian: 'квартира', french: 'appartement', exampleRussian: 'Моя квартира небольшая.', exampleFrench: 'Mon appartement est petit.', level: 'A1' },
+  { id: 'a1_33', russian: 'комната', french: 'chambre', exampleRussian: 'Это моя комната.', exampleFrench: 'C\'est ma chambre.', level: 'A1' },
+  { id: 'a1_34', russian: 'кухня', french: 'cuisine', exampleRussian: 'Мама готовит на кухне.', exampleFrench: 'Maman cuisine dans la cuisine.', level: 'A1' },
+  { id: 'a1_35', russian: 'ванная', french: 'salle de bain', exampleRussian: 'Ванная чистая.', exampleFrench: 'La salle de bain est propre.', level: 'A1' },
+  { id: 'a1_36', russian: 'туалет', french: 'toilettes', exampleRussian: 'Где туалет?', exampleFrench: 'Où sont les toilettes ?', level: 'A1' },
+  { id: 'a1_37', russian: 'окно', french: 'fenêtre', exampleRussian: 'Открой окно, пожалуйста.', exampleFrench: 'Ouvre la fenêtre, s\'il te plaît.', level: 'A1' },
+  { id: 'a1_38', russian: 'дверь', french: 'porte', exampleRussian: 'Закрой дверь.', exampleFrench: 'Ferme la porte.', level: 'A1' },
+  { id: 'a1_39', russian: 'стол', french: 'table', exampleRussian: 'Книга на столе.', exampleFrench: 'Le livre est sur la table.', level: 'A1' },
+  { id: 'a1_40', russian: 'стул', french: 'chaise', exampleRussian: 'Сядь на стул.', exampleFrench: 'Assieds-toi sur la chaise.', level: 'A1' },
+  { id: 'a1_41', russian: 'кровать', french: 'lit', exampleRussian: 'Я сплю на кровати.', exampleFrench: 'Je dors dans le lit.', level: 'A1' },
+  { id: 'a1_42', russian: 'книга', french: 'livre', exampleRussian: 'Я читаю интересную книгу.', exampleFrench: 'Je lis un livre intéressant.', level: 'A1' },
+  { id: 'a1_43', russian: 'телефон', french: 'téléphone', exampleRussian: 'Где мой телефон?', exampleFrench: 'Où est mon téléphone ?', level: 'A1' },
+  { id: 'a1_44', russian: 'компьютер', french: 'ordinateur', exampleRussian: 'Мой компьютер новый.', exampleFrench: 'Mon ordinateur est neuf.', level: 'A1' },
+  { id: 'a1_45', russian: 'телевизор', french: 'télévision', exampleRussian: 'Я смотрю телевизор.', exampleFrench: 'Je regarde la télévision.', level: 'A1' },
+  { id: 'a1_46', russian: 'лампа', french: 'lampe', exampleRussian: 'Включи лампу.', exampleFrench: 'Allume la lampe.', level: 'A1' },
+  { id: 'a1_47', russian: 'часы', french: 'horloge', exampleRussian: 'Часы показывают три часа.', exampleFrench: 'L\'horloge indique trois heures.', level: 'A1' },
+  { id: 'a1_48', russian: 'ключ', french: 'clé', exampleRussian: 'Я забыл ключи дома.', exampleFrench: 'J\'ai oublié mes clés à la maison.', level: 'A1' },
+  { id: 'a1_49', russian: 'зеркало', french: 'miroir', exampleRussian: 'Посмотри в зеркало.', exampleFrench: 'Regarde dans le miroir.', level: 'A1' },
+  { id: 'a1_50', russian: 'картина', french: 'tableau', exampleRussian: 'Красивая картина на стене.', exampleFrench: 'Il y a un beau tableau au mur.', level: 'A1' },
 
-  // Niveau B2 - Intermédiaire avancé (20 mots)
-  {
-    id: '61',
-    russian: 'предполагать',
-    french: 'supposer',
-    exampleRussian: 'Я предполагаю, что он придёт.',
-    exampleFrench: 'Je suppose qu\'il viendra.',
-    level: 'B2'
-  },
-  {
-    id: '62',
-    russian: 'обстоятельство',
-    french: 'circonstance',
-    exampleRussian: 'При данных обстоятельствах это невозможно.',
-    exampleFrench: 'Dans ces circonstances, c\'est impossible.',
-    level: 'B2'
-  },
-  {
-    id: '63',
-    russian: 'предпринимать',
-    french: 'entreprendre',
-    exampleRussian: 'Мы должны предпринять меры.',
-    exampleFrench: 'Nous devons entreprendre des mesures.',
-    level: 'B2'
-  },
-  {
-    id: '64',
-    russian: 'сущность',
-    french: 'essence',
-    exampleRussian: 'В этом сущность проблемы.',
-    exampleFrench: 'C\'est l\'essence du problème.',
-    level: 'B2'
-  },
-  {
-    id: '65',
-    russian: 'совокупность',
-    french: 'ensemble',
-    exampleRussian: 'Совокупность факторов важна.',
-    exampleFrench: 'L\'ensemble des facteurs est important.',
-    level: 'B2'
-  },
-  {
-    id: '66',
-    russian: 'противоречие',
-    french: 'contradiction',
-    exampleRussian: 'В его словах есть противоречие.',
-    exampleFrench: 'Il y a une contradiction dans ses paroles.',
-    level: 'B2'
-  },
-  {
-    id: '67',
-    russian: 'доказательство',
-    french: 'preuve',
-    exampleRussian: 'Нужны убедительные доказательства.',
-    exampleFrench: 'Il faut des preuves convaincantes.',
-    level: 'B2'
-  },
-  {
-    id: '68',
-    russian: 'последствие',
-    french: 'conséquence',
-    exampleRussian: 'Последствия могут быть серьёзными.',
-    exampleFrench: 'Les conséquences peuvent être graves.',
-    level: 'B2'
-  },
-  {
-    id: '69',
-    russian: 'взаимодействие',
-    french: 'interaction',
-    exampleRussian: 'Взаимодействие между людьми важно.',
-    exampleFrench: 'L\'interaction entre les gens est importante.',
-    level: 'B2'
-  },
-  {
-    id: '70',
-    russian: 'формирование',
-    french: 'formation',
-    exampleRussian: 'Формирование личности происходит в детстве.',
-    exampleFrench: 'La formation de la personnalité se fait dans l\'enfance.',
-    level: 'B2'
-  },
-  {
-    id: '71',
-    russian: 'осуществление',
-    french: 'réalisation',
-    exampleRussian: 'Осуществление проекта займёт год.',
-    exampleFrench: 'La réalisation du projet prendra un an.',
-    level: 'B2'
-  },
-  {
-    id: '72',
-    russian: 'воздействие',
-    french: 'impact',
-    exampleRussian: 'Воздействие на окружающую среду минимально.',
-    exampleFrench: 'L\'impact sur l\'environnement est minimal.',
-    level: 'B2'
-  },
-  {
-    id: '73',
-    russian: 'преимущество',
-    french: 'avantage',
-    exampleRussian: 'Это даёт нам преимущество.',
-    exampleFrench: 'Cela nous donne un avantage.',
-    level: 'B2'
-  },
-  {
-    id: '74',
-    russian: 'недостаток',
-    french: 'inconvénient',
-    exampleRussian: 'У этого метода есть недостатки.',
-    exampleFrench: 'Cette méthode a des inconvénients.',
-    level: 'B2'
-  },
-  {
-    id: '75',
-    russian: 'стремление',
-    french: 'aspiration',
-    exampleRussian: 'Его стремление к знаниям велико.',
-    exampleFrench: 'Son aspiration au savoir est grande.',
-    level: 'B2'
-  },
-  {
-    id: '76',
-    russian: 'восприятие',
-    french: 'perception',
-    exampleRussian: 'Восприятие мира у каждого своё.',
-    exampleFrench: 'Chacun a sa propre perception du monde.',
-    level: 'B2'
-  },
-  {
-    id: '77',
-    russian: 'склонность',
-    french: 'tendance',
-    exampleRussian: 'У него склонность к музыке.',
-    exampleFrench: 'Il a une tendance pour la musique.',
-    level: 'B2'
-  },
-  {
-    id: '78',
-    russian: 'устойчивость',
-    french: 'stabilité',
-    exampleRussian: 'Финансовая устойчивость важна.',
-    exampleFrench: 'La stabilité financière est importante.',
-    level: 'B2'
-  },
-  {
-    id: '79',
-    russian: 'эффективность',
-    french: 'efficacité',
-    exampleRussian: 'Эффективность метода доказана.',
-    exampleFrench: 'L\'efficacité de la méthode est prouvée.',
-    level: 'B2'
-  },
-  {
-    id: '80',
-    russian: 'целесообразность',
-    french: 'opportunité',
-    exampleRussian: 'Целесообразность решения очевидна.',
-    exampleFrench: 'L\'opportunité de la décision est évidente.',
-    level: 'B2'
-  }
+  // Nourriture (20 mots)
+  { id: 'a1_51', russian: 'еда', french: 'nourriture', exampleRussian: 'Эта еда очень вкусная.', exampleFrench: 'Cette nourriture est très délicieuse.', level: 'A1' },
+  { id: 'a1_52', russian: 'вода', french: 'eau', exampleRussian: 'Можно мне стакан воды?', exampleFrench: 'Puis-je avoir un verre d\'eau ?', level: 'A1' },
+  { id: 'a1_53', russian: 'хлеб', french: 'pain', exampleRussian: 'Я ем хлеб с маслом.', exampleFrench: 'Je mange du pain avec du beurre.', level: 'A1' },
+  { id: 'a1_54', russian: 'молоко', french: 'lait', exampleRussian: 'Дети пьют молоко.', exampleFrench: 'Les enfants boivent du lait.', level: 'A1' },
+  { id: 'a1_55', russian: 'чай', french: 'thé', exampleRussian: 'Я пью чай утром.', exampleFrench: 'Je bois du thé le matin.', level: 'A1' },
+  { id: 'a1_56', russian: 'кофе', french: 'café', exampleRussian: 'Я хочу кофе.', exampleFrench: 'Je veux du café.', level: 'A1' },
+  { id: 'a1_57', russian: 'сок', french: 'jus', exampleRussian: 'Апельсиновый сок вкусный.', exampleFrench: 'Le jus d\'orange est délicieux.', level: 'A1' },
+  { id: 'a1_58', russian: 'мясо', french: 'viande', exampleRussian: 'Я ем мясо.', exampleFrench: 'Je mange de la viande.', level: 'A1' },
+  { id: 'a1_59', russian: 'рыба', french: 'poisson', exampleRussian: 'Рыба полезная.', exampleFrench: 'Le poisson est bon pour la santé.', level: 'A1' },
+  { id: 'a1_60', russian: 'овощи', french: 'légumes', exampleRussian: 'Ешь больше овощей.', exampleFrench: 'Mange plus de légumes.', level: 'A1' },
+  { id: 'a1_61', russian: 'фрукты', french: 'fruits', exampleRussian: 'Фрукты очень полезные.', exampleFrench: 'Les fruits sont très bons pour la santé.', level: 'A1' },
+  { id: 'a1_62', russian: 'яблоко', french: 'pomme', exampleRussian: 'Я ем яблоко.', exampleFrench: 'Je mange une pomme.', level: 'A1' },
+  { id: 'a1_63', russian: 'банан', french: 'banane', exampleRussian: 'Банан жёлтый.', exampleFrench: 'La banane est jaune.', level: 'A1' },
+  { id: 'a1_64', russian: 'апельсин', french: 'orange', exampleRussian: 'Апельсин сладкий.', exampleFrench: 'L\'orange est sucrée.', level: 'A1' },
+  { id: 'a1_65', russian: 'сахар', french: 'sucre', exampleRussian: 'Добавь сахар в чай.', exampleFrench: 'Ajoute du sucre dans le thé.', level: 'A1' },
+  { id: 'a1_66', russian: 'соль', french: 'sel', exampleRussian: 'Передай мне соль.', exampleFrench: 'Passe-moi le sel.', level: 'A1' },
+  { id: 'a1_67', russian: 'масло', french: 'beurre', exampleRussian: 'Намажь масло на хлеб.', exampleFrench: 'Étale du beurre sur le pain.', level: 'A1' },
+  { id: 'a1_68', russian: 'сыр', french: 'fromage', exampleRussian: 'Я люблю сыр.', exampleFrench: 'J\'aime le fromage.', level: 'A1' },
+  { id: 'a1_69', russian: 'яйцо', french: 'œuf', exampleRussian: 'На завтрак я ем яйцо.', exampleFrench: 'Je mange un œuf au petit-déjeuner.', level: 'A1' },
+  { id: 'a1_70', russian: 'суп', french: 'soupe', exampleRussian: 'Суп горячий.', exampleFrench: 'La soupe est chaude.', level: 'A1' },
+
+  // Ville et lieux (15 mots)
+  { id: 'a1_71', russian: 'город', french: 'ville', exampleRussian: 'Санкт-Петербург красивый город.', exampleFrench: 'Saint-Pétersbourg est une belle ville.', level: 'A1' },
+  { id: 'a1_72', russian: 'улица', french: 'rue', exampleRussian: 'Я живу на тихой улице.', exampleFrench: 'J\'habite dans une rue calme.', level: 'A1' },
+  { id: 'a1_73', russian: 'магазин', french: 'magasin', exampleRussian: 'Я иду в магазин.', exampleFrench: 'Je vais au magasin.', level: 'A1' },
+  { id: 'a1_74', russian: 'парк', french: 'parc', exampleRussian: 'Дети играют в парке.', exampleFrench: 'Les enfants jouent au parc.', level: 'A1' },
+  { id: 'a1_75', russian: 'школа', french: 'école', exampleRussian: 'Дети идут в школу.', exampleFrench: 'Les enfants vont à l\'école.', level: 'A1' },
+  { id: 'a1_76', russian: 'больница', french: 'hôpital', exampleRussian: 'Больница рядом.', exampleFrench: 'L\'hôpital est à proximité.', level: 'A1' },
+  { id: 'a1_77', russian: 'аптека', french: 'pharmacie', exampleRussian: 'Мне нужна аптека.', exampleFrench: 'J\'ai besoin d\'une pharmacie.', level: 'A1' },
+  { id: 'a1_78', russian: 'ресторан', french: 'restaurant', exampleRussian: 'Этот ресторан дорогой.', exampleFrench: 'Ce restaurant est cher.', level: 'A1' },
+  { id: 'a1_79', russian: 'кафе', french: 'café', exampleRussian: 'Встретимся в кафе.', exampleFrench: 'Retrouvons-nous au café.', level: 'A1' },
+  { id: 'a1_80', russian: 'банк', french: 'banque', exampleRussian: 'Банк открыт до шести.', exampleFrench: 'La banque est ouverte jusqu\'à six heures.', level: 'A1' },
+  { id: 'a1_81', russian: 'почта', french: 'poste', exampleRussian: 'Почта закрыта.', exampleFrench: 'La poste est fermée.', level: 'A1' },
+  { id: 'a1_82', russian: 'метро', french: 'métro', exampleRussian: 'Я еду на метро.', exampleFrench: 'Je prends le métro.', level: 'A1' },
+  { id: 'a1_83', russian: 'остановка', french: 'arrêt', exampleRussian: 'Автобусная остановка там.', exampleFrench: 'L\'arrêt de bus est là-bas.', level: 'A1' },
+  { id: 'a1_84', russian: 'площадь', french: 'place', exampleRussian: 'Красная площадь известная.', exampleFrench: 'La Place Rouge est célèbre.', level: 'A1' },
+  { id: 'a1_85', russian: 'мост', french: 'pont', exampleRussian: 'Мост через реку.', exampleFrench: 'Le pont enjambe la rivière.', level: 'A1' },
+
+  // Temps et nombres (15 mots)
+  { id: 'a1_86', russian: 'время', french: 'temps', exampleRussian: 'Сколько времени?', exampleFrench: 'Quelle heure est-il ?', level: 'A1' },
+  { id: 'a1_87', russian: 'час', french: 'heure', exampleRussian: 'Сейчас три часа.', exampleFrench: 'Il est trois heures maintenant.', level: 'A1' },
+  { id: 'a1_88', russian: 'минута', french: 'minute', exampleRussian: 'Подожди минуту.', exampleFrench: 'Attends une minute.', level: 'A1' },
+  { id: 'a1_89', russian: 'день', french: 'jour', exampleRussian: 'Сегодня хороший день.', exampleFrench: 'Aujourd\'hui est une bonne journée.', level: 'A1' },
+  { id: 'a1_90', russian: 'ночь', french: 'nuit', exampleRussian: 'Спокойной ночи!', exampleFrench: 'Bonne nuit !', level: 'A1' },
+  { id: 'a1_91', russian: 'утро', french: 'matin', exampleRussian: 'Доброе утро!', exampleFrench: 'Bonjour (matin) !', level: 'A1' },
+  { id: 'a1_92', russian: 'вечер', french: 'soir', exampleRussian: 'Добрый вечер!', exampleFrench: 'Bonsoir !', level: 'A1' },
+  { id: 'a1_93', russian: 'неделя', french: 'semaine', exampleRussian: 'Встретимся на следующей неделе.', exampleFrench: 'On se voit la semaine prochaine.', level: 'A1' },
+  { id: 'a1_94', russian: 'месяц', french: 'mois', exampleRussian: 'Я был там месяц назад.', exampleFrench: 'J\'y étais il y a un mois.', level: 'A1' },
+  { id: 'a1_95', russian: 'год', french: 'an', exampleRussian: 'Мне двадцать лет.', exampleFrench: 'J\'ai vingt ans.', level: 'A1' },
+  { id: 'a1_96', russian: 'сегодня', french: 'aujourd\'hui', exampleRussian: 'Сегодня среда.', exampleFrench: 'Aujourd\'hui, c\'est mercredi.', level: 'A1' },
+  { id: 'a1_97', russian: 'завтра', french: 'demain', exampleRussian: 'Увидимся завтра.', exampleFrench: 'On se voit demain.', level: 'A1' },
+  { id: 'a1_98', russian: 'вчера', french: 'hier', exampleRussian: 'Вчера было холодно.', exampleFrench: 'Il faisait froid hier.', level: 'A1' },
+  { id: 'a1_99', russian: 'сейчас', french: 'maintenant', exampleRussian: 'Я занят сейчас.', exampleFrench: 'Je suis occupé maintenant.', level: 'A1' },
+  { id: 'a1_100', russian: 'всегда', french: 'toujours', exampleRussian: 'Я всегда помню это.', exampleFrench: 'Je m\'en souviens toujours.', level: 'A1' },
+
+  // ===== NIVEAU A2 (150 mots supplémentaires) =====
+  
+  // Travail et études
+  { id: 'a2_1', russian: 'работа', french: 'travail', exampleRussian: 'Моя работа очень интересная.', exampleFrench: 'Mon travail est très intéressant.', level: 'A2' },
+  { id: 'a2_2', russian: 'учиться', french: 'étudier', exampleRussian: 'Я учусь в университете.', exampleFrench: 'J\'étudie à l\'université.', level: 'A2' },
+  { id: 'a2_3', russian: 'университет', french: 'université', exampleRussian: 'Университет большой.', exampleFrench: 'L\'université est grande.', level: 'A2' },
+  { id: 'a2_4', russian: 'учитель', french: 'professeur', exampleRussian: 'Мой учитель строгий.', exampleFrench: 'Mon professeur est strict.', level: 'A2' },
+  { id: 'a2_5', russian: 'студент', french: 'étudiant', exampleRussian: 'Я студент второго курса.', exampleFrench: 'Je suis étudiant en deuxième année.', level: 'A2' },
+  { id: 'a2_6', russian: 'урок', french: 'leçon', exampleRussian: 'Урок начинается в девять.', exampleFrench: 'La leçon commence à neuf heures.', level: 'A2' },
+  { id: 'a2_7', russian: 'экзамен', french: 'examen', exampleRussian: 'Завтра экзамен.', exampleFrench: 'L\'examen est demain.', level: 'A2' },
+  { id: 'a2_8', russian: 'офис', french: 'bureau', exampleRussian: 'Я работаю в офисе.', exampleFrench: 'Je travaille au bureau.', level: 'A2' },
+  { id: 'a2_9', russian: 'коллега', french: 'collègue', exampleRussian: 'Мои коллеги дружелюбные.', exampleFrench: 'Mes collègues sont sympathiques.', level: 'A2' },
+  { id: 'a2_10', russian: 'начальник', french: 'chef', exampleRussian: 'Мой начальник справедливый.', exampleFrench: 'Mon chef est juste.', level: 'A2' },
+  
+  // Transport
+  { id: 'a2_11', russian: 'машина', french: 'voiture', exampleRussian: 'Моя машина синяя.', exampleFrench: 'Ma voiture est bleue.', level: 'A2' },
+  { id: 'a2_12', russian: 'автобус', french: 'bus', exampleRussian: 'Я езжу на автобусе.', exampleFrench: 'Je prends le bus.', level: 'A2' },
+  { id: 'a2_13', russian: 'трамвай', french: 'tramway', exampleRussian: 'Трамвай едет медленно.', exampleFrench: 'Le tramway roule lentement.', level: 'A2' },
+  { id: 'a2_14', russian: 'поезд', french: 'train', exampleRussian: 'Поезд отправляется в восемь.', exampleFrench: 'Le train part à huit heures.', level: 'A2' },
+  { id: 'a2_15', russian: 'самолёт', french: 'avion', exampleRussian: 'Самолёт летит в Париж.', exampleFrench: 'L\'avion vole vers Paris.', level: 'A2' },
+  { id: 'a2_16', russian: 'билет', french: 'billet', exampleRussian: 'Мне нужен билет.', exampleFrench: 'J\'ai besoin d\'un billet.', level: 'A2' },
+  { id: 'a2_17', russian: 'вокзал', french: 'gare', exampleRussian: 'Встретимся на вокзале.', exampleFrench: 'Retrouvons-nous à la gare.', level: 'A2' },
+  { id: 'a2_18', russian: 'аэропорт', french: 'aéroport', exampleRussian: 'Аэропорт далеко.', exampleFrench: 'L\'aéroport est loin.', level: 'A2' },
+  { id: 'a2_19', russian: 'такси', french: 'taxi', exampleRussian: 'Вызови такси.', exampleFrench: 'Appelle un taxi.', level: 'A2' },
+  { id: 'a2_20', russian: 'велосипед', french: 'vélo', exampleRussian: 'Я езжу на велосипеде.', exampleFrench: 'Je fais du vélo.', level: 'A2' },
+  
+  // Activités et loisirs
+  { id: 'a2_21', russian: 'музыка', french: 'musique', exampleRussian: 'Я слушаю музыку каждый день.', exampleFrench: 'J\'écoute de la musique tous les jours.', level: 'A2' },
+  { id: 'a2_22', russian: 'спорт', french: 'sport', exampleRussian: 'Он занимается спортом.', exampleFrench: 'Il fait du sport.', level: 'A2' },
+  { id: 'a2_23', russian: 'кино', french: 'cinéma', exampleRussian: 'Мы идём в кино сегодня.', exampleFrench: 'Nous allons au cinéma aujourd\'hui.', level: 'A2' },
+  { id: 'a2_24', russian: 'театр', french: 'théâtre', exampleRussian: 'Театр находится в центре.', exampleFrench: 'Le théâtre est au centre.', level: 'A2' },
+  { id: 'a2_25', russian: 'музей', french: 'musée', exampleRussian: 'Музей открыт до пяти.', exampleFrench: 'Le musée est ouvert jusqu\'à cinq heures.', level: 'A2' },
+  { id: 'a2_26', russian: 'концерт', french: 'concert', exampleRussian: 'Концерт начинается в семь.', exampleFrench: 'Le concert commence à sept heures.', level: 'A2' },
+  { id: 'a2_27', russian: 'игра', french: 'jeu', exampleRussian: 'Дети играют в игру.', exampleFrench: 'Les enfants jouent à un jeu.', level: 'A2' },
+  { id: 'a2_28', russian: 'футбол', french: 'football', exampleRussian: 'Я играю в футбол.', exampleFrench: 'Je joue au football.', level: 'A2' },
+  { id: 'a2_29', russian: 'теннис', french: 'tennis', exampleRussian: 'Она играет в теннис.', exampleFrench: 'Elle joue au tennis.', level: 'A2' },
+  { id: 'a2_30', russian: 'плавание', french: 'natation', exampleRussian: 'Плавание полезно.', exampleFrench: 'La natation est bonne pour la santé.', level: 'A2' },
+  
+  // Achats et argent
+  { id: 'a2_31', russian: 'деньги', french: 'argent', exampleRussian: 'У меня нет денег.', exampleFrench: 'Je n\'ai pas d\'argent.', level: 'A2' },
+  { id: 'a2_32', russian: 'цена', french: 'prix', exampleRussian: 'Какая цена?', exampleFrench: 'Quel est le prix ?', level: 'A2' },
+  { id: 'a2_33', russian: 'дорого', french: 'cher', exampleRussian: 'Это слишком дорого.', exampleFrench: 'C\'est trop cher.', level: 'A2' },
+  { id: 'a2_34', russian: 'дёшево', french: 'bon marché', exampleRussian: 'Это дёшево.', exampleFrench: 'C\'est bon marché.', level: 'A2' },
+  { id: 'a2_35', russian: 'покупка', french: 'achat', exampleRussian: 'Удачная покупка!', exampleFrench: 'Bon achat !', level: 'A2' },
+  { id: 'a2_36', russian: 'продавец', french: 'vendeur', exampleRussian: 'Продавец помог мне.', exampleFrench: 'Le vendeur m\'a aidé.', level: 'A2' },
+  { id: 'a2_37', russian: 'скидка', french: 'réduction', exampleRussian: 'Есть скидка?', exampleFrench: 'Y a-t-il une réduction ?', level: 'A2' },
+  { id: 'a2_38', russian: 'касса', french: 'caisse', exampleRussian: 'Касса там.', exampleFrench: 'La caisse est là-bas.', level: 'A2' },
+  { id: 'a2_39', russian: 'карта', french: 'carte', exampleRussian: 'Можно платить картой?', exampleFrench: 'Peut-on payer par carte ?', level: 'A2' },
+  { id: 'a2_40', russian: 'наличные', french: 'espèces', exampleRussian: 'Я плачу наличными.', exampleFrench: 'Je paie en espèces.', level: 'A2' },
+  
+  // Vêtements
+  { id: 'a2_41', russian: 'одежда', french: 'vêtements', exampleRussian: 'Мне нужна новая одежда.', exampleFrench: 'J\'ai besoin de nouveaux vêtements.', level: 'A2' },
+  { id: 'a2_42', russian: 'рубашка', french: 'chemise', exampleRussian: 'Белая рубашка красивая.', exampleFrench: 'La chemise blanche est belle.', level: 'A2' },
+  { id: 'a2_43', russian: 'брюки', french: 'pantalon', exampleRussian: 'Эти брюки удобные.', exampleFrench: 'Ce pantalon est confortable.', level: 'A2' },
+  { id: 'a2_44', russian: 'платье', french: 'robe', exampleRussian: 'Красное платье элегантное.', exampleFrench: 'La robe rouge est élégante.', level: 'A2' },
+  { id: 'a2_45', russian: 'юбка', french: 'jupe', exampleRussian: 'Юбка короткая.', exampleFrench: 'La jupe est courte.', level: 'A2' },
+  { id: 'a2_46', russian: 'обувь', french: 'chaussures', exampleRussian: 'Обувь удобная.', exampleFrench: 'Les chaussures sont confortables.', level: 'A2' },
+  { id: 'a2_47', russian: 'куртка', french: 'veste', exampleRussian: 'Куртка тёплая.', exampleFrench: 'La veste est chaude.', level: 'A2' },
+  { id: 'a2_48', russian: 'шапка', french: 'bonnet', exampleRussian: 'Надень шапку.', exampleFrench: 'Mets ton bonnet.', level: 'A2' },
+  { id: 'a2_49', russian: 'перчатки', french: 'gants', exampleRussian: 'Перчатки тёплые.', exampleFrench: 'Les gants sont chauds.', level: 'A2' },
+  { id: 'a2_50', russian: 'шарф', french: 'écharpe', exampleRussian: 'Шарф длинный.', exampleFrench: 'L\'écharpe est longue.', level: 'A2' },
+  
+  // Météo et nature
+  { id: 'a2_51', russian: 'погода', french: 'météo', exampleRussian: 'Сегодня хорошая погода.', exampleFrench: 'Il fait beau aujourd\'hui.', level: 'A2' },
+  { id: 'a2_52', russian: 'солнце', french: 'soleil', exampleRussian: 'Солнце светит.', exampleFrench: 'Le soleil brille.', level: 'A2' },
+  { id: 'a2_53', russian: 'дождь', french: 'pluie', exampleRussian: 'Идёт дождь.', exampleFrench: 'Il pleut.', level: 'A2' },
+  { id: 'a2_54', russian: 'снег', french: 'neige', exampleRussian: 'Идёт снег.', exampleFrench: 'Il neige.', level: 'A2' },
+  { id: 'a2_55', russian: 'ветер', french: 'vent', exampleRussian: 'Сильный ветер.', exampleFrench: 'Il y a du vent fort.', level: 'A2' },
+  { id: 'a2_56', russian: 'тепло', french: 'chaud', exampleRussian: 'Сегодня тепло.', exampleFrench: 'Il fait chaud aujourd\'hui.', level: 'A2' },
+  { id: 'a2_57', russian: 'холодно', french: 'froid', exampleRussian: 'Зимой холодно.', exampleFrench: 'Il fait froid en hiver.', level: 'A2' },
+  { id: 'a2_58', russian: 'зима', french: 'hiver', exampleRussian: 'Зима холодная.', exampleFrench: 'L\'hiver est froid.', level: 'A2' },
+  { id: 'a2_59', russian: 'весна', french: 'printemps', exampleRussian: 'Весна красивая.', exampleFrench: 'Le printemps est beau.', level: 'A2' },
+  { id: 'a2_60', russian: 'лето', french: 'été', exampleRussian: 'Летом жарко.', exampleFrench: 'Il fait chaud en été.', level: 'A2' },
+  { id: 'a2_61', russian: 'осень', french: 'automne', exampleRussian: 'Осень дождливая.', exampleFrench: 'L\'automne est pluvieux.', level: 'A2' },
+  { id: 'a2_62', russian: 'дерево', french: 'arbre', exampleRussian: 'Большое дерево в саду.', exampleFrench: 'Il y a un grand arbre dans le jardin.', level: 'A2' },
+  { id: 'a2_63', russian: 'цветок', french: 'fleur', exampleRussian: 'Красивый цветок.', exampleFrench: 'Une belle fleur.', level: 'A2' },
+  { id: 'a2_64', russian: 'река', french: 'rivière', exampleRussian: 'Река глубокая.', exampleFrench: 'La rivière est profonde.', level: 'A2' },
+  { id: 'a2_65', russian: 'море', french: 'mer', exampleRussian: 'Море синее.', exampleFrench: 'La mer est bleue.', level: 'A2' },
+  
+  // Santé et corps
+  { id: 'a2_66', russian: 'здоровье', french: 'santé', exampleRussian: 'Здоровье очень важно.', exampleFrench: 'La santé est très importante.', level: 'A2' },
+  { id: 'a2_67', russian: 'врач', french: 'médecin', exampleRussian: 'Мне нужно к врачу.', exampleFrench: 'Je dois voir un médecin.', level: 'A2' },
+  { id: 'a2_68', russian: 'болезнь', french: 'maladie', exampleRussian: 'Это серьёзная болезнь.', exampleFrench: 'C\'est une maladie grave.', level: 'A2' },
+  { id: 'a2_69', russian: 'температура', french: 'température', exampleRussian: 'У меня температура.', exampleFrench: 'J\'ai de la fièvre.', level: 'A2' },
+  { id: 'a2_70', russian: 'голова', french: 'tête', exampleRussian: 'У меня болит голова.', exampleFrench: 'J\'ai mal à la tête.', level: 'A2' },
+  { id: 'a2_71', russian: 'глаз', french: 'œil', exampleRussian: 'Мои глаза голубые.', exampleFrench: 'Mes yeux sont bleus.', level: 'A2' },
+  { id: 'a2_72', russian: 'ухо', french: 'oreille', exampleRussian: 'У меня болит ухо.', exampleFrench: 'J\'ai mal à l\'oreille.', level: 'A2' },
+  { id: 'a2_73', russian: 'нос', french: 'nez', exampleRussian: 'Нос красный.', exampleFrench: 'Le nez est rouge.', level: 'A2' },
+  { id: 'a2_74', russian: 'рот', french: 'bouche', exampleRussian: 'Открой рот.', exampleFrench: 'Ouvre la bouche.', level: 'A2' },
+  { id: 'a2_75', russian: 'рука', french: 'main', exampleRussian: 'Вымой руки.', exampleFrench: 'Lave-toi les mains.', level: 'A2' },
+  { id: 'a2_76', russian: 'нога', french: 'jambe', exampleRussian: 'У меня болит нога.', exampleFrench: 'J\'ai mal à la jambe.', level: 'A2' },
+  { id: 'a2_77', russian: 'спина', french: 'dos', exampleRussian: 'Моя спина болит.', exampleFrench: 'Mon dos me fait mal.', level: 'A2' },
+  { id: 'a2_78', russian: 'живот', french: 'ventre', exampleRussian: 'У меня болит живот.', exampleFrench: 'J\'ai mal au ventre.', level: 'A2' },
+  { id: 'a2_79', russian: 'сердце', french: 'cœur', exampleRussian: 'Сердце бьётся быстро.', exampleFrench: 'Le cœur bat vite.', level: 'A2' },
+  { id: 'a2_80', russian: 'лекарство', french: 'médicament', exampleRussian: 'Прими лекарство.', exampleFrench: 'Prends le médicament.', level: 'A2' },
+  
+  // Communication
+  { id: 'a2_81', russian: 'говорить', french: 'parler', exampleRussian: 'Я говорю по-русски.', exampleFrench: 'Je parle russe.', level: 'A2' },
+  { id: 'a2_82', russian: 'слушать', french: 'écouter', exampleRussian: 'Я слушаю музыку.', exampleFrench: 'J\'écoute de la musique.', level: 'A2' },
+  { id: 'a2_83', russian: 'писать', french: 'écrire', exampleRussian: 'Я пишу письмо.', exampleFrench: 'J\'écris une lettre.', level: 'A2' },
+  { id: 'a2_84', russian: 'читать', french: 'lire', exampleRussian: 'Я читаю книгу.', exampleFrench: 'Je lis un livre.', level: 'A2' },
+  { id: 'a2_85', russian: 'звонить', french: 'téléphoner', exampleRussian: 'Я звоню другу.', exampleFrench: 'Je téléphone à mon ami.', level: 'A2' },
+  { id: 'a2_86', russian: 'отвечать', french: 'répondre', exampleRussian: 'Ответь на вопрос.', exampleFrench: 'Réponds à la question.', level: 'A2' },
+  { id: 'a2_87', russian: 'спрашивать', french: 'demander', exampleRussian: 'Я спрашиваю учителя.', exampleFrench: 'Je demande au professeur.', level: 'A2' },
+  { id: 'a2_88', russian: 'объяснять', french: 'expliquer', exampleRussian: 'Объясни мне это.', exampleFrench: 'Explique-moi ça.', level: 'A2' },
+  { id: 'a2_89', russian: 'понимать', french: 'comprendre', exampleRussian: 'Я понимаю тебя.', exampleFrench: 'Je te comprends.', level: 'A2' },
+  { id: 'a2_90', russian: 'знать', french: 'savoir', exampleRussian: 'Я знаю ответ.', exampleFrench: 'Je connais la réponse.', level: 'A2' },
+  
+  // Actions quotidiennes
+  { id: 'a2_91', russian: 'вставать', french: 'se lever', exampleRussian: 'Я встаю в семь.', exampleFrench: 'Je me lève à sept heures.', level: 'A2' },
+  { id: 'a2_92', russian: 'умываться', french: 'se laver', exampleRussian: 'Я умываюсь утром.', exampleFrench: 'Je me lave le matin.', level: 'A2' },
+  { id: 'a2_93', russian: 'завтракать', french: 'prendre le petit-déjeuner', exampleRussian: 'Я завтракаю в восемь.', exampleFrench: 'Je prends mon petit-déjeuner à huit heures.', level: 'A2' },
+  { id: 'a2_94', russian: 'обедать', french: 'déjeuner', exampleRussian: 'Мы обедаем вместе.', exampleFrench: 'Nous déjeunons ensemble.', level: 'A2' },
+  { id: 'a2_95', russian: 'ужинать', french: 'dîner', exampleRussian: 'Семья ужинает в семь.', exampleFrench: 'La famille dîne à sept heures.', level: 'A2' },
+  { id: 'a2_96', russian: 'спать', french: 'dormir', exampleRussian: 'Я сплю восемь часов.', exampleFrench: 'Je dors huit heures.', level: 'A2' },
+  { id: 'a2_97', russian: 'отдыхать', french: 'se reposer', exampleRussian: 'Я отдыхаю дома.', exampleFrench: 'Je me repose à la maison.', level: 'A2' },
+  { id: 'a2_98', russian: 'гулять', french: 'se promener', exampleRussian: 'Я гуляю в парке.', exampleFrench: 'Je me promène au parc.', level: 'A2' },
+  { id: 'a2_99', russian: 'готовить', french: 'cuisiner', exampleRussian: 'Я готовлю обед.', exampleFrench: 'Je prépare le déjeuner.', level: 'A2' },
+  { id: 'a2_100', russian: 'убирать', french: 'nettoyer', exampleRussian: 'Я убираю комнату.', exampleFrench: 'Je nettoie la chambre.', level: 'A2' },
+  
+  // Sentiments et émotions
+  { id: 'a2_101', russian: 'любить', french: 'aimer', exampleRussian: 'Я люблю музыку.', exampleFrench: 'J\'aime la musique.', level: 'A2' },
+  { id: 'a2_102', russian: 'нравиться', french: 'plaire', exampleRussian: 'Мне нравится этот фильм.', exampleFrench: 'J\'aime ce film.', level: 'A2' },
+  { id: 'a2_103', russian: 'хотеть', french: 'vouloir', exampleRussian: 'Я хочу кофе.', exampleFrench: 'Je veux du café.', level: 'A2' },
+  { id: 'a2_104', russian: 'радоваться', french: 'se réjouir', exampleRussian: 'Я радуюсь встрече.', exampleFrench: 'Je me réjouis de la rencontre.', level: 'A2' },
+  { id: 'a2_105', russian: 'грустить', french: 'être triste', exampleRussian: 'Не грусти!', exampleFrench: 'Ne sois pas triste !', level: 'A2' },
+  { id: 'a2_106', russian: 'бояться', french: 'avoir peur', exampleRussian: 'Я боюсь темноты.', exampleFrench: 'J\'ai peur du noir.', level: 'A2' },
+  { id: 'a2_107', russian: 'надеяться', french: 'espérer', exampleRussian: 'Я надеюсь на лучшее.', exampleFrench: 'J\'espère le meilleur.', level: 'A2' },
+  { id: 'a2_108', russian: 'удивляться', french: 's\'étonner', exampleRussian: 'Я удивляюсь результату.', exampleFrench: 'Je m\'étonne du résultat.', level: 'A2' },
+  { id: 'a2_109', russian: 'сердиться', french: 'se fâcher', exampleRussian: 'Не сердись на меня.', exampleFrench: 'Ne te fâche pas contre moi.', level: 'A2' },
+  { id: 'a2_110', russian: 'скучать', french: 's\'ennuyer', exampleRussian: 'Я скучаю по дому.', exampleFrench: 'La maison me manque.', level: 'A2' },
+  
+  // Adjectifs descriptifs
+  { id: 'a2_111', russian: 'большой', french: 'grand', exampleRussian: 'Большой дом.', exampleFrench: 'Grande maison.', level: 'A2' },
+  { id: 'a2_112', russian: 'маленький', french: 'petit', exampleRussian: 'Маленькая кошка.', exampleFrench: 'Petit chat.', level: 'A2' },
+  { id: 'a2_113', russian: 'хороший', french: 'bon', exampleRussian: 'Хороший день.', exampleFrench: 'Bonne journée.', level: 'A2' },
+  { id: 'a2_114', russian: 'плохой', french: 'mauvais', exampleRussian: 'Плохая погода.', exampleFrench: 'Mauvais temps.', level: 'A2' },
+  { id: 'a2_115', russian: 'новый', french: 'nouveau', exampleRussian: 'Новая машина.', exampleFrench: 'Nouvelle voiture.', level: 'A2' },
+  { id: 'a2_116', russian: 'старый', french: 'vieux', exampleRussian: 'Старый дом.', exampleFrench: 'Vieille maison.', level: 'A2' },
+  { id: 'a2_117', russian: 'красивый', french: 'beau', exampleRussian: 'Красивая девушка.', exampleFrench: 'Belle fille.', level: 'A2' },
+  { id: 'a2_118', russian: 'умный', french: 'intelligent', exampleRussian: 'Умный ребёнок.', exampleFrench: 'Enfant intelligent.', level: 'A2' },
+  { id: 'a2_119', russian: 'интересный', french: 'intéressant', exampleRussian: 'Интересная книга.', exampleFrench: 'Livre intéressant.', level: 'A2' },
+  { id: 'a2_120', russian: 'скучный', french: 'ennuyeux', exampleRussian: 'Скучный фильм.', exampleFrench: 'Film ennuyeux.', level: 'A2' },
+  { id: 'a2_121', russian: 'весёлый', french: 'joyeux', exampleRussian: 'Весёлая песня.', exampleFrench: 'Chanson joyeuse.', level: 'A2' },
+  { id: 'a2_122', russian: 'добрый', french: 'gentil', exampleRussian: 'Добрый человек.', exampleFrench: 'Personne gentille.', level: 'A2' },
+  { id: 'a2_123', russian: 'быстрый', french: 'rapide', exampleRussian: 'Быстрая машина.', exampleFrench: 'Voiture rapide.', level: 'A2' },
+  { id: 'a2_124', russian: 'медленный', french: 'lent', exampleRussian: 'Медленный поезд.', exampleFrench: 'Train lent.', level: 'A2' },
+  { id: 'a2_125', russian: 'сильный', french: 'fort', exampleRussian: 'Сильный мужчина.', exampleFrench: 'Homme fort.', level: 'A2' },
+  { id: 'a2_126', russian: 'слабый', french: 'faible', exampleRussian: 'Слабый сигнал.', exampleFrench: 'Signal faible.', level: 'A2' },
+  { id: 'a2_127', russian: 'чистый', french: 'propre', exampleRussian: 'Чистая комната.', exampleFrench: 'Chambre propre.', level: 'A2' },
+  { id: 'a2_128', russian: 'грязный', french: 'sale', exampleRussian: 'Грязная посуда.', exampleFrench: 'Vaisselle sale.', level: 'A2' },
+  { id: 'a2_129', russian: 'лёгкий', french: 'facile', exampleRussian: 'Лёгкая задача.', exampleFrench: 'Tâche facile.', level: 'A2' },
+  { id: 'a2_130', russian: 'трудный', french: 'difficile', exampleRussian: 'Трудный экзамен.', exampleFrench: 'Examen difficile.', level: 'A2' },
+  
+  // Couleurs
+  { id: 'a2_131', russian: 'цвет', french: 'couleur', exampleRussian: 'Какой цвет?', exampleFrench: 'Quelle couleur ?', level: 'A2' },
+  { id: 'a2_132', russian: 'белый', french: 'blanc', exampleRussian: 'Белая рубашка.', exampleFrench: 'Chemise blanche.', level: 'A2' },
+  { id: 'a2_133', russian: 'чёрный', french: 'noir', exampleRussian: 'Чёрный кофе.', exampleFrench: 'Café noir.', level: 'A2' },
+  { id: 'a2_134', russian: 'красный', french: 'rouge', exampleRussian: 'Красное яблоко.', exampleFrench: 'Pomme rouge.', level: 'A2' },
+  { id: 'a2_135', russian: 'синий', french: 'bleu', exampleRussian: 'Синее небо.', exampleFrench: 'Ciel bleu.', level: 'A2' },
+  { id: 'a2_136', russian: 'зелёный', french: 'vert', exampleRussian: 'Зелёная трава.', exampleFrench: 'Herbe verte.', level: 'A2' },
+  { id: 'a2_137', russian: 'жёлтый', french: 'jaune', exampleRussian: 'Жёлтый банан.', exampleFrench: 'Banane jaune.', level: 'A2' },
+  { id: 'a2_138', russian: 'серый', french: 'gris', exampleRussian: 'Серое платье.', exampleFrench: 'Robe grise.', level: 'A2' },
+  { id: 'a2_139', russian: 'коричневый', french: 'marron', exampleRussian: 'Коричневая обувь.', exampleFrench: 'Chaussures marron.', level: 'A2' },
+  { id: 'a2_140', russian: 'розовый', french: 'rose', exampleRussian: 'Розовый цветок.', exampleFrench: 'Fleur rose.', level: 'A2' },
+  
+  // Questions et mots interrogatifs
+  { id: 'a2_141', russian: 'вопрос', french: 'question', exampleRussian: 'У меня есть вопрос.', exampleFrench: 'J\'ai une question.', level: 'A2' },
+  { id: 'a2_142', russian: 'ответ', french: 'réponse', exampleRussian: 'Я знаю ответ.', exampleFrench: 'Je connais la réponse.', level: 'A2' },
+  { id: 'a2_143', russian: 'кто', french: 'qui', exampleRussian: 'Кто это?', exampleFrench: 'Qui est-ce ?', level: 'A2' },
+  { id: 'a2_144', russian: 'что', french: 'quoi', exampleRussian: 'Что это?', exampleFrench: 'Qu\'est-ce que c\'est ?', level: 'A2' },
+  { id: 'a2_145', russian: 'где', french: 'où', exampleRussian: 'Где ты живёшь?', exampleFrench: 'Où habites-tu ?', level: 'A2' },
+  { id: 'a2_146', russian: 'когда', french: 'quand', exampleRussian: 'Когда ты приедешь?', exampleFrench: 'Quand viendras-tu ?', level: 'A2' },
+  { id: 'a2_147', russian: 'почему', french: 'pourquoi', exampleRussian: 'Почему ты грустный?', exampleFrench: 'Pourquoi es-tu triste ?', level: 'A2' },
+  { id: 'a2_148', russian: 'как', french: 'comment', exampleRussian: 'Как дела?', exampleFrench: 'Comment ça va ?', level: 'A2' },
+  { id: 'a2_149', russian: 'сколько', french: 'combien', exampleRussian: 'Сколько это стоит?', exampleFrench: 'Combien ça coûte ?', level: 'A2' },
+  { id: 'a2_150', russian: 'какой', french: 'quel', exampleRussian: 'Какой сегодня день?', exampleFrench: 'Quel jour sommes-nous ?', level: 'A2' },
+
+  // ===== NIVEAU B1 (100 mots) =====
+  
+  // Société et relations
+  { id: 'b1_1', russian: 'общество', french: 'société', exampleRussian: 'Современное общество очень быстро меняется.', exampleFrench: 'La société moderne change très rapidement.', level: 'B1' },
+  { id: 'b1_2', russian: 'культура', french: 'culture', exampleRussian: 'Русская культура очень богатая.', exampleFrench: 'La culture russe est très riche.', level: 'B1' },
+  { id: 'b1_3', russian: 'традиция', french: 'tradition', exampleRussian: 'Мы сохраняем традиции.', exampleFrench: 'Nous préservons les traditions.', level: 'B1' },
+  { id: 'b1_4', russian: 'обычай', french: 'coutume', exampleRussian: 'Это старый обычай.', exampleFrench: 'C\'est une vieille coutume.', level: 'B1' },
+  { id: 'b1_5', russian: 'население', french: 'population', exampleRussian: 'Население города растёт.', exampleFrench: 'La population de la ville croît.', level: 'B1' },
+  { id: 'b1_6', russian: 'гражданин', french: 'citoyen', exampleRussian: 'Я гражданин России.', exampleFrench: 'Je suis citoyen de Russie.', level: 'B1' },
+  { id: 'b1_7', russian: 'права', french: 'droits', exampleRussian: 'У всех есть права.', exampleFrench: 'Tout le monde a des droits.', level: 'B1' },
+  { id: 'b1_8', russian: 'обязанность', french: 'devoir', exampleRussian: 'Это моя обязанность.', exampleFrench: 'C\'est mon devoir.', level: 'B1' },
+  { id: 'b1_9', russian: 'закон', french: 'loi', exampleRussian: 'Закон справедливый.', exampleFrench: 'La loi est juste.', level: 'B1' },
+  { id: 'b1_10', russian: 'правило', french: 'règle', exampleRussian: 'Соблюдай правила.', exampleFrench: 'Respecte les règles.', level: 'B1' },
+  
+  // Éducation et développement
+  { id: 'b1_11', russian: 'образование', french: 'éducation', exampleRussian: 'Образование играет важную роль.', exampleFrench: 'L\'éducation joue un rôle important.', level: 'B1' },
+  { id: 'b1_12', russian: 'знание', french: 'connaissance', exampleRussian: 'Знание - сила.', exampleFrench: 'La connaissance est le pouvoir.', level: 'B1' },
+  { id: 'b1_13', russian: 'наука', french: 'science', exampleRussian: 'Наука развивается.', exampleFrench: 'La science se développe.', level: 'B1' },
+  { id: 'b1_14', russian: 'исследование', french: 'recherche', exampleRussian: 'Научное исследование требует времени.', exampleFrench: 'La recherche scientifique demande du temps.', level: 'B1' },
+  { id: 'b1_15', russian: 'опыт', french: 'expérience', exampleRussian: 'У меня большой опыт работы.', exampleFrench: 'J\'ai beaucoup d\'expérience professionnelle.', level: 'B1' },
+  { id: 'b1_16', russian: 'развитие', french: 'développement', exampleRussian: 'Развитие ребёнка важно.', exampleFrench: 'Le développement de l\'enfant est important.', level: 'B1' },
+  { id: 'b1_17', russian: 'успех', french: 'succès', exampleRussian: 'Желаю успеха!', exampleFrench: 'Je te souhaite du succès !', level: 'B1' },
+  { id: 'b1_18', russian: 'достижение', french: 'accomplissement', exampleRussian: 'Это большое достижение для нашей команды.', exampleFrench: 'C\'est un grand accomplissement pour notre équipe.', level: 'B1' },
+  { id: 'b1_19', russian: 'прогресс', french: 'progrès', exampleRussian: 'Мы видим прогресс.', exampleFrench: 'Nous voyons des progrès.', level: 'B1' },
+  { id: 'b1_20', russian: 'улучшение', french: 'amélioration', exampleRussian: 'Заметно улучшение.', exampleFrench: 'L\'amélioration est visible.', level: 'B1' },
+  
+  // Économie et travail  
+  { id: 'b1_21', russian: 'экономика', french: 'économie', exampleRussian: 'Экономика страны растёт.', exampleFrench: 'L\'économie du pays croît.', level: 'B1' },
+  { id: 'b1_22', russian: 'бизнес', french: 'affaires', exampleRussian: 'Он занимается бизнесом.', exampleFrench: 'Il fait des affaires.', level: 'B1' },
+  { id: 'b1_23', russian: 'компания', french: 'entreprise', exampleRussian: 'Наша компания успешная.', exampleFrench: 'Notre entreprise a du succès.', level: 'B1' },
+  { id: 'b1_24', russian: 'рынок', french: 'marché', exampleRussian: 'Рынок конкурентный.', exampleFrench: 'Le marché est concurrentiel.', level: 'B1' },
+  { id: 'b1_25', russian: 'торговля', french: 'commerce', exampleRussian: 'Международная торговля важна.', exampleFrench: 'Le commerce international est important.', level: 'B1' },
+  { id: 'b1_26', russian: 'промышленность', french: 'industrie', exampleRussian: 'Промышленность развивается.', exampleFrench: 'L\'industrie se développe.', level: 'B1' },
+  { id: 'b1_27', russian: 'производство', french: 'production', exampleRussian: 'Производство увеличилось.', exampleFrench: 'La production a augmenté.', level: 'B1' },
+  { id: 'b1_28', russian: 'услуга', french: 'service', exampleRussian: 'Качественная услуга.', exampleFrench: 'Service de qualité.', level: 'B1' },
+  { id: 'b1_29', russian: 'доход', french: 'revenu', exampleRussian: 'Мой доход стабильный.', exampleFrench: 'Mon revenu est stable.', level: 'B1' },
+  { id: 'b1_30', russian: 'зарплата', french: 'salaire', exampleRussian: 'Зарплата достойная.', exampleFrench: 'Le salaire est décent.', level: 'B1' },
+  
+  // Politique
+  { id: 'b1_31', russian: 'политика', french: 'politique', exampleRussian: 'Он интересуется политикой.', exampleFrench: 'Il s\'intéresse à la politique.', level: 'B1' },
+  { id: 'b1_32', russian: 'правительство', french: 'gouvernement', exampleRussian: 'Правительство приняло решение.', exampleFrench: 'Le gouvernement a pris une décision.', level: 'B1' },
+  { id: 'b1_33', russian: 'власть', french: 'pouvoir', exampleRussian: 'Власть должна быть справедливой.', exampleFrench: 'Le pouvoir doit être juste.', level: 'B1' },
+  { id: 'b1_34', russian: 'выборы', french: 'élections', exampleRussian: 'Скоро выборы.', exampleFrench: 'Les élections approchent.', level: 'B1' },
+  { id: 'b1_35', russian: 'голосование', french: 'vote', exampleRussian: 'Голосование началось.', exampleFrench: 'Le vote a commencé.', level: 'B1' },
+  { id: 'b1_36', russian: 'партия', french: 'parti', exampleRussian: 'Политическая партия.', exampleFrench: 'Parti politique.', level: 'B1' },
+  { id: 'b1_37', russian: 'лидер', french: 'leader', exampleRussian: 'Он настоящий лидер.', exampleFrench: 'C\'est un vrai leader.', level: 'B1' },
+  { id: 'b1_38', russian: 'демократия', french: 'démocratie', exampleRussian: 'Демократия важна.', exampleFrench: 'La démocratie est importante.', level: 'B1' },
+  { id: 'b1_39', russian: 'свобода', french: 'liberté', exampleRussian: 'Свобода слова необходима.', exampleFrench: 'La liberté d\'expression est nécessaire.', level: 'B1' },
+  { id: 'b1_40', russian: 'независимость', french: 'indépendance', exampleRussian: 'Независимость важна.', exampleFrench: 'L\'indépendance est importante.', level: 'B1' },
+  
+  // Technologie et innovation
+  { id: 'b1_41', russian: 'технология', french: 'technologie', exampleRussian: 'Технология развивается быстро.', exampleFrench: 'La technologie se développe rapidement.', level: 'B1' },
+  { id: 'b1_42', russian: 'изобретение', french: 'invention', exampleRussian: 'Великое изобретение.', exampleFrench: 'Grande invention.', level: 'B1' },
+  { id: 'b1_43', russian: 'открытие', french: 'découverte', exampleRussian: 'Научное открытие.', exampleFrench: 'Découverte scientifique.', level: 'B1' },
+  { id: 'b1_44', russian: 'инновация', french: 'innovation', exampleRussian: 'Инновация необходима.', exampleFrench: 'L\'innovation est nécessaire.', level: 'B1' },
+  { id: 'b1_45', russian: 'интернет', french: 'internet', exampleRussian: 'Интернет изменил мир.', exampleFrench: 'Internet a changé le monde.', level: 'B1' },
+  { id: 'b1_46', russian: 'программа', french: 'programme', exampleRussian: 'Компьютерная программа.', exampleFrench: 'Programme informatique.', level: 'B1' },
+  { id: 'b1_47', russian: 'система', french: 'système', exampleRussian: 'Эффективная система.', exampleFrench: 'Système efficace.', level: 'B1' },
+  { id: 'b1_48', russian: 'метод', french: 'méthode', exampleRussian: 'Новый метод обучения.', exampleFrench: 'Nouvelle méthode d\'enseignement.', level: 'B1' },
+  { id: 'b1_49', russian: 'способ', french: 'façon', exampleRussian: 'Есть другой способ.', exampleFrench: 'Il y a une autre façon.', level: 'B1' },
+  { id: 'b1_50', russian: 'средство', french: 'moyen', exampleRussian: 'Эффективное средство.', exampleFrench: 'Moyen efficace.', level: 'B1' },
+  
+  // Nature et environnement
+  { id: 'b1_51', russian: 'природа', french: 'nature', exampleRussian: 'Природа прекрасна весной.', exampleFrench: 'La nature est magnifique au printemps.', level: 'B1' },
+  { id: 'b1_52', russian: 'окружающая среда', french: 'environnement', exampleRussian: 'Мы должны защищать окружающую среду.', exampleFrench: 'Nous devons protéger l\'environnement.', level: 'B1' },
+  { id: 'b1_53', russian: 'экология', french: 'écologie', exampleRussian: 'Экология важна.', exampleFrench: 'L\'écologie est importante.', level: 'B1' },
+  { id: 'b1_54', russian: 'загрязнение', french: 'pollution', exampleRussian: 'Загрязнение воздуха опасно.', exampleFrench: 'La pollution de l\'air est dangereuse.', level: 'B1' },
+  { id: 'b1_55', russian: 'климат', french: 'climat', exampleRussian: 'Климат меняется.', exampleFrench: 'Le climat change.', level: 'B1' },
+  { id: 'b1_56', russian: 'катастрофа', french: 'catastrophe', exampleRussian: 'Экологическая катастрофа.', exampleFrench: 'Catastrophe écologique.', level: 'B1' },
+  { id: 'b1_57', russian: 'ресурсы', french: 'ressources', exampleRussian: 'Природные ресурсы.', exampleFrench: 'Ressources naturelles.', level: 'B1' },
+  { id: 'b1_58', russian: 'энергия', french: 'énergie', exampleRussian: 'Возобновляемая энергия.', exampleFrench: 'Énergie renouvelable.', level: 'B1' },
+  { id: 'b1_59', russian: 'защита', french: 'protection', exampleRussian: 'Защита природы.', exampleFrench: 'Protection de la nature.', level: 'B1' },
+  { id: 'b1_60', russian: 'сохранение', french: 'préservation', exampleRussian: 'Сохранение видов.', exampleFrench: 'Préservation des espèces.', level: 'B1' },
+  
+  // Concepts abstraits
+  { id: 'b1_61', russian: 'возможность', french: 'possibilité', exampleRussian: 'У нас есть возможность учиться.', exampleFrench: 'Nous avons la possibilité d\'étudier.', level: 'B1' },
+  { id: 'b1_62', russian: 'проблема', french: 'problème', exampleRussian: 'Мы должны решить эту проблему.', exampleFrench: 'Nous devons résoudre ce problème.', level: 'B1' },
+  { id: 'b1_63', russian: 'решение', french: 'solution', exampleRussian: 'Я нашёл решение.', exampleFrench: 'J\'ai trouvé une solution.', level: 'B1' },
+  { id: 'b1_64', russian: 'цель', french: 'objectif', exampleRussian: 'Моя цель - выучить русский язык.', exampleFrench: 'Mon objectif est d\'apprendre le russe.', level: 'B1' },
+  { id: 'b1_65', russian: 'задача', french: 'tâche', exampleRussian: 'Сложная задача.', exampleFrench: 'Tâche complexe.', level: 'B1' },
+  { id: 'b1_66', russian: 'результат', french: 'résultat', exampleRussian: 'Хороший результат.', exampleFrench: 'Bon résultat.', level: 'B1' },
+  { id: 'b1_67', russian: 'влияние', french: 'influence', exampleRussian: 'Это имеет большое влияние.', exampleFrench: 'Cela a une grande influence.', level: 'B1' },
+  { id: 'b1_68', russian: 'значение', french: 'signification', exampleRussian: 'Какое значение этого слова?', exampleFrench: 'Quelle est la signification de ce mot ?', level: 'B1' },
+  { id: 'b1_69', russian: 'смысл', french: 'sens', exampleRussian: 'В этом есть смысл.', exampleFrench: 'Cela a du sens.', level: 'B1' },
+  { id: 'b1_70', russian: 'важность', french: 'importance', exampleRussian: 'Важность образования.', exampleFrench: 'L\'importance de l\'éducation.', level: 'B1' },
+  
+  // Relations et interactions
+  { id: 'b1_71', russian: 'отношение', french: 'relation', exampleRussian: 'Наши отношения хорошие.', exampleFrench: 'Nos relations sont bonnes.', level: 'B1' },
+  { id: 'b1_72', russian: 'связь', french: 'lien', exampleRussian: 'Между ними есть связь.', exampleFrench: 'Il y a un lien entre eux.', level: 'B1' },
+  { id: 'b1_73', russian: 'общение', french: 'communication', exampleRussian: 'Общение важно.', exampleFrench: 'La communication est importante.', level: 'B1' },
+  { id: 'b1_74', russian: 'контакт', french: 'contact', exampleRussian: 'Поддерживай контакт.', exampleFrench: 'Garde le contact.', level: 'B1' },
+  { id: 'b1_75', russian: 'встреча', french: 'rencontre', exampleRussian: 'Встреча назначена.', exampleFrench: 'La rencontre est fixée.', level: 'B1' },
+  { id: 'b1_76', russian: 'знакомство', french: 'connaissance', exampleRussian: 'Приятное знакомство.', exampleFrench: 'Agréable connaissance.', level: 'B1' },
+  { id: 'b1_77', russian: 'дружба', french: 'amitié', exampleRussian: 'Настоящая дружба.', exampleFrench: 'Vraie amitié.', level: 'B1' },
+  { id: 'b1_78', russian: 'любовь', french: 'amour', exampleRussian: 'Любовь сильна.', exampleFrench: 'L\'amour est fort.', level: 'B1' },
+  { id: 'b1_79', russian: 'уважение', french: 'respect', exampleRussian: 'Взаимное уважение.', exampleFrench: 'Respect mutuel.', level: 'B1' },
+  { id: 'b1_80', russian: 'доверие', french: 'confiance', exampleRussian: 'Полное доверие.', exampleFrench: 'Confiance totale.', level: 'B1' },
+  
+  // Processus et actions
+  { id: 'b1_81', russian: 'участие', french: 'participation', exampleRussian: 'Ваше участие важно.', exampleFrench: 'Votre participation est importante.', level: 'B1' },
+  { id: 'b1_82', russian: 'создание', french: 'création', exampleRussian: 'Создание нового проекта.', exampleFrench: 'Création d\'un nouveau projet.', level: 'B1' },
+  { id: 'b1_83', russian: 'изменение', french: 'changement', exampleRussian: 'Большое изменение.', exampleFrench: 'Grand changement.', level: 'B1' },
+  { id: 'b1_84', russian: 'использование', french: 'utilisation', exampleRussian: 'Правильное использование.', exampleFrench: 'Utilisation correcte.', level: 'B1' },
+  { id: 'b1_85', russian: 'применение', french: 'application', exampleRussian: 'Практическое применение.', exampleFrench: 'Application pratique.', level: 'B1' },
+  { id: 'b1_86', russian: 'организация', french: 'organisation', exampleRussian: 'Хорошая организация.', exampleFrench: 'Bonne organisation.', level: 'B1' },
+  { id: 'b1_87', russian: 'управление', french: 'gestion', exampleRussian: 'Эффективное управление.', exampleFrench: 'Gestion efficace.', level: 'B1' },
+  { id: 'b1_88', russian: 'планирование', french: 'planification', exampleRussian: 'Планирование проекта.', exampleFrench: 'Planification du projet.', level: 'B1' },
+  { id: 'b1_89', russian: 'выполнение', french: 'exécution', exampleRussian: 'Выполнение задачи.', exampleFrench: 'Exécution de la tâche.', level: 'B1' },
+  { id: 'b1_90', russian: 'реализация', french: 'réalisation', exampleRussian: 'Реализация плана.', exampleFrench: 'Réalisation du plan.', level: 'B1' },
+  
+  // Art et créativité
+  { id: 'b1_91', russian: 'искусство', french: 'art', exampleRussian: 'Я увлекаюсь искусством.', exampleFrench: 'Je suis passionné par l\'art.', level: 'B1' },
+  { id: 'b1_92', russian: 'творчество', french: 'créativité', exampleRussian: 'Творчество важно.', exampleFrench: 'La créativité est importante.', level: 'B1' },
+  { id: 'b1_93', russian: 'художник', french: 'artiste', exampleRussian: 'Известный художник.', exampleFrench: 'Artiste célèbre.', level: 'B1' },
+  { id: 'b1_94', russian: 'писатель', french: 'écrivain', exampleRussian: 'Талантливый писатель.', exampleFrench: 'Écrivain talentueux.', level: 'B1' },
+  { id: 'b1_95', russian: 'композитор', french: 'compositeur', exampleRussian: 'Великий композитор.', exampleFrench: 'Grand compositeur.', level: 'B1' },
+  { id: 'b1_96', russian: 'произведение', french: 'œuvre', exampleRussian: 'Литературное произведение.', exampleFrench: 'Œuvre littéraire.', level: 'B1' },
+  { id: 'b1_97', russian: 'выставка', french: 'exposition', exampleRussian: 'Выставка картин.', exampleFrench: 'Exposition de tableaux.', level: 'B1' },
+  { id: 'b1_98', russian: 'представление', french: 'représentation', exampleRussian: 'Театральное представление.', exampleFrench: 'Représentation théâtrale.', level: 'B1' },
+  { id: 'b1_99', russian: 'фестиваль', french: 'festival', exampleRussian: 'Музыкальный фестиваль.', exampleFrench: 'Festival de musique.', level: 'B1' },
+  { id: 'b1_100', russian: 'зритель', french: 'spectateur', exampleRussian: 'Зритель аплодирует.', exampleFrench: 'Le spectateur applaudit.', level: 'B1' },
+
+  // ===== NIVEAU B2 (50 mots) =====
+  
+  // Concepts complexes
+  { id: 'b2_1', russian: 'предполагать', french: 'supposer', exampleRussian: 'Я предполагаю, что он придёт.', exampleFrench: 'Je suppose qu\'il viendra.', level: 'B2' },
+  { id: 'b2_2', russian: 'обстоятельство', french: 'circonstance', exampleRussian: 'При данных обстоятельствах это невозможно.', exampleFrench: 'Dans ces circonstances, c\'est impossible.', level: 'B2' },
+  { id: 'b2_3', russian: 'предпринимать', french: 'entreprendre', exampleRussian: 'Мы должны предпринять меры.', exampleFrench: 'Nous devons entreprendre des mesures.', level: 'B2' },
+  { id: 'b2_4', russian: 'сущность', french: 'essence', exampleRussian: 'В этом сущность проблемы.', exampleFrench: 'C\'est l\'essence du problème.', level: 'B2' },
+  { id: 'b2_5', russian: 'совокупность', french: 'ensemble', exampleRussian: 'Совокупность факторов важна.', exampleFrench: 'L\'ensemble des facteurs est important.', level: 'B2' },
+  { id: 'b2_6', russian: 'противоречие', french: 'contradiction', exampleRussian: 'В его словах есть противоречие.', exampleFrench: 'Il y a une contradiction dans ses paroles.', level: 'B2' },
+  { id: 'b2_7', russian: 'доказательство', french: 'preuve', exampleRussian: 'Нужны убедительные доказательства.', exampleFrench: 'Il faut des preuves convaincantes.', level: 'B2' },
+  { id: 'b2_8', russian: 'последствие', french: 'conséquence', exampleRussian: 'Последствия могут быть серьёзными.', exampleFrench: 'Les conséquences peuvent être graves.', level: 'B2' },
+  { id: 'b2_9', russian: 'взаимодействие', french: 'interaction', exampleRussian: 'Взаимодействие между людьми важно.', exampleFrench: 'L\'interaction entre les gens est importante.', level: 'B2' },
+  { id: 'b2_10', russian: 'формирование', french: 'formation', exampleRussian: 'Формирование личности происходит в детстве.', exampleFrench: 'La formation de la personnalité se fait dans l\'enfance.', level: 'B2' },
+  { id: 'b2_11', russian: 'осуществление', french: 'réalisation', exampleRussian: 'Осуществление проекта займёт год.', exampleFrench: 'La réalisation du projet prendra un an.', level: 'B2' },
+  { id: 'b2_12', russian: 'воздействие', french: 'impact', exampleRussian: 'Воздействие на окружающую среду минимально.', exampleFrench: 'L\'impact sur l\'environnement est minimal.', level: 'B2' },
+  { id: 'b2_13', russian: 'преимущество', french: 'avantage', exampleRussian: 'Это даёт нам преимущество.', exampleFrench: 'Cela nous donne un avantage.', level: 'B2' },
+  { id: 'b2_14', russian: 'недостаток', french: 'inconvénient', exampleRussian: 'У этого метода есть недостатки.', exampleFrench: 'Cette méthode a des inconvénients.', level: 'B2' },
+  { id: 'b2_15', russian: 'стремление', french: 'aspiration', exampleRussian: 'Его стремление к знаниям велико.', exampleFrench: 'Son aspiration au savoir est grande.', level: 'B2' },
+  { id: 'b2_16', russian: 'восприятие', french: 'perception', exampleRussian: 'Восприятие мира у каждого своё.', exampleFrench: 'Chacun a sa propre perception du monde.', level: 'B2' },
+  { id: 'b2_17', russian: 'склонность', french: 'tendance', exampleRussian: 'У него склонность к музыке.', exampleFrench: 'Il a une tendance pour la musique.', level: 'B2' },
+  { id: 'b2_18', russian: 'устойчивость', french: 'stabilité', exampleRussian: 'Финансовая устойчивость важна.', exampleFrench: 'La stabilité financière est importante.', level: 'B2' },
+  { id: 'b2_19', russian: 'эффективность', french: 'efficacité', exampleRussian: 'Эффективность метода доказана.', exampleFrench: 'L\'efficacité de la méthode est prouvée.', level: 'B2' },
+  { id: 'b2_20', russian: 'целесообразность', french: 'opportunité', exampleRussian: 'Целесообразность решения очевидна.', exampleFrench: 'L\'opportunité de la décision est évidente.', level: 'B2' },
+  { id: 'b2_21', russian: 'проявление', french: 'manifestation', exampleRussian: 'Проявление симптомов.', exampleFrench: 'Manifestation des symptômes.', level: 'B2' },
+  { id: 'b2_22', russian: 'функционирование', french: 'fonctionnement', exampleRussian: 'Нормальное функционирование системы.', exampleFrench: 'Fonctionnement normal du système.', level: 'B2' },
+  { id: 'b2_23', russian: 'обеспечение', french: 'fourniture', exampleRussian: 'Обеспечение безопасности.', exampleFrench: 'Fourniture de la sécurité.', level: 'B2' },
+  { id: 'b2_24', russian: 'соответствие', french: 'conformité', exampleRussian: 'Соответствие стандартам.', exampleFrench: 'Conformité aux normes.', level: 'B2' },
+  { id: 'b2_25', russian: 'нарушение', french: 'violation', exampleRussian: 'Нарушение правил.', exampleFrench: 'Violation des règles.', level: 'B2' },
+  { id: 'b2_26', russian: 'существование', french: 'existence', exampleRussian: 'Существование проблемы.', exampleFrench: 'Existence du problème.', level: 'B2' },
+  { id: 'b2_27', russian: 'распространение', french: 'diffusion', exampleRussian: 'Распространение информации.', exampleFrench: 'Diffusion de l\'information.', level: 'B2' },
+  { id: 'b2_28', russian: 'утверждение', french: 'affirmation', exampleRussian: 'Спорное утверждение.', exampleFrench: 'Affirmation controversée.', level: 'B2' },
+  { id: 'b2_29', russian: 'определение', french: 'définition', exampleRussian: 'Точное определение.', exampleFrench: 'Définition précise.', level: 'B2' },
+  { id: 'b2_30', russian: 'установление', french: 'établissement', exampleRussian: 'Установление факта.', exampleFrench: 'Établissement du fait.', level: 'B2' },
+  { id: 'b2_31', russian: 'выявление', french: 'identification', exampleRussian: 'Выявление причин.', exampleFrench: 'Identification des causes.', level: 'B2' },
+  { id: 'b2_32', russian: 'рассмотрение', french: 'examen', exampleRussian: 'Рассмотрение вопроса.', exampleFrench: 'Examen de la question.', level: 'B2' },
+  { id: 'b2_33', russian: 'согласование', french: 'coordination', exampleRussian: 'Согласование действий.', exampleFrench: 'Coordination des actions.', level: 'B2' },
+  { id: 'b2_34', russian: 'сочетание', french: 'combinaison', exampleRussian: 'Удачное сочетание.', exampleFrench: 'Bonne combinaison.', level: 'B2' },
+  { id: 'b2_35', russian: 'превращение', french: 'transformation', exampleRussian: 'Превращение энергии.', exampleFrench: 'Transformation de l\'énergie.', level: 'B2' },
+  { id: 'b2_36', russian: 'зависимость', french: 'dépendance', exampleRussian: 'Зависимость от факторов.', exampleFrench: 'Dépendance aux facteurs.', level: 'B2' },
+  { id: 'b2_37', russian: 'самостоятельность', french: 'autonomie', exampleRussian: 'Полная самостоятельность.', exampleFrench: 'Autonomie complète.', level: 'B2' },
+  { id: 'b2_38', russian: 'сложность', french: 'complexité', exampleRussian: 'Сложность задачи.', exampleFrench: 'Complexité de la tâche.', level: 'B2' },
+  { id: 'b2_39', russian: 'простота', french: 'simplicité', exampleRussian: 'Простота решения.', exampleFrench: 'Simplicité de la solution.', level: 'B2' },
+  { id: 'b2_40', russian: 'разнообразие', french: 'diversité', exampleRussian: 'Разнообразие культур.', exampleFrench: 'Diversité des cultures.', level: 'B2' },
+  { id: 'b2_41', russian: 'единство', french: 'unité', exampleRussian: 'Единство цели.', exampleFrench: 'Unité de but.', level: 'B2' },
+  { id: 'b2_42', russian: 'общность', french: 'communauté', exampleRussian: 'Общность интересов.', exampleFrench: 'Communauté d\'intérêts.', level: 'B2' },
+  { id: 'b2_43', russian: 'различие', french: 'différence', exampleRussian: 'Существенное различие.', exampleFrench: 'Différence substantielle.', level: 'B2' },
+  { id: 'b2_44', russian: 'сходство', french: 'similarité', exampleRussian: 'Поразительное сходство.', exampleFrench: 'Similarité frappante.', level: 'B2' },
+  { id: 'b2_45', russian: 'своеобразие', french: 'originalité', exampleRussian: 'Своеобразие стиля.', exampleFrench: 'Originalité du style.', level: 'B2' },
+  { id: 'b2_46', russian: 'отличительный', french: 'distinctif', exampleRussian: 'Отличительная черта.', exampleFrench: 'Trait distinctif.', level: 'B2' },
+  { id: 'b2_47', russian: 'характерный', french: 'caractéristique', exampleRussian: 'Характерная особенность.', exampleFrench: 'Particularité caractéristique.', level: 'B2' },
+  { id: 'b2_48', russian: 'типичный', french: 'typique', exampleRussian: 'Типичный пример.', exampleFrench: 'Exemple typique.', level: 'B2' },
+  { id: 'b2_49', russian: 'специфический', french: 'spécifique', exampleRussian: 'Специфические условия.', exampleFrench: 'Conditions spécifiques.', level: 'B2' },
+  { id: 'b2_50', russian: 'универсальный', french: 'universel', exampleRussian: 'Универсальное правило.', exampleFrench: 'Règle universelle.', level: 'B2' },
 ];

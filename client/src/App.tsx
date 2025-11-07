@@ -7,6 +7,7 @@ import Dictionary from "@/pages/Dictionary";
 import Flashcards from "@/pages/Flashcards";
 import Vocabulary from "@/pages/Vocabulary";
 import AnimatedBackground from "@/components/AnimatedBackground";
+import ThemeProvider from "@/components/ThemeProvider";
 
 function Navigation() {
   const [location, setLocation] = useLocation();
@@ -76,12 +77,14 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <AnimatedBackground />
-        <Navigation />
-        <Router />
-        <Toaster />
-      </TooltipProvider>
+      <ThemeProvider>
+        <TooltipProvider>
+          <AnimatedBackground />
+          <Navigation />
+          <Router />
+          <Toaster />
+        </TooltipProvider>
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }
